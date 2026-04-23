@@ -1,0 +1,55 @@
+<nav class="navbar navbar-expand-sm fixed-top prime-nav" id="mainNav">
+  <div class="container">
+    <a class="prime-brand" [routerLink]="['/']">MOVIEDB</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav me-auto ms-4 gap-1">
+        <li class="nav-item">
+          <a [routerLink]="['/']" routerLinkActive="nav-active" [routerLinkActiveOptions]="{exact:true}" class="prime-nav-link">Home</a>
+        </li>
+        <li class="nav-item">
+          <a [routerLink]="['/movies']" routerLinkActive="nav-active" class="prime-nav-link">Movies</a>
+        </li>
+        <li class="nav-item">
+          <a [routerLink]="['/stats']" routerLinkActive="nav-active" class="prime-nav-link">Stats</a>
+        </li>
+      </ul>
+      <ul class="navbar-nav align-items-center gap-3">
+        @if (!webService.isLoggedIn()) {
+          <li class="nav-item">
+            <a [routerLink]="['/login']" class="prime-nav-link">Sign In</a>
+          </li>
+          <li class="nav-item">
+            <a [routerLink]="['/register']" class="btn-prime-nav">Get Started</a>
+          </li>
+        }
+        @if (webService.isLoggedIn()) {
+          <li class="nav-item">
+            <a [routerLink]="['/watchlist']" routerLinkActive="nav-active" class="prime-nav-link watchlist-link">
+              ❤️ Watchlist
+              @if (getWatchlistCount() > 0) {
+                <span class="watchlist-badge">{{ getWatchlistCount() }}</span>
+              }
+            </a>
+          </li>
+          <li class="nav-item d-flex align-items-center gap-2" style="cursor:pointer" [routerLink]="['/profile']">
+            <div class="prime-avatar">{{ webService.getUsername()?.charAt(0)?.toUpperCase() }}</div>
+            <span class="prime-username">{{ webService.getUsername() }}</span>
+          </li>
+          <li class="nav-item">
+            <button class="prime-logout-btn" (click)="logout()">Sign Out</button>
+          </li>
+        }
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<script>
+  window.addEventListener('scroll', () => {
+    const nav = document.getElementById('mainNav');
+    if (nav) nav.classList.toggle('scrolled', window.scrollY > 20);
+  });
+</script>

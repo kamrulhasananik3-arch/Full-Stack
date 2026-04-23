@@ -1,0 +1,37 @@
+<div class="container page-fade">
+  <div class="watchlist-header">
+    <h1 class="watchlist-title">My <span>Watchlist</span></h1>
+    @if (movies.length > 0) {
+      <p class="results-count">{{ movies.length }} saved {{ movies.length === 1 ? 'movie' : 'movies' }}</p>
+    }
+  </div>
+
+  @if (movies.length === 0) {
+    <div class="text-center py-5">
+      <div style="font-size:4rem;opacity:0.12">❤️</div>
+      <p class="mt-3" style="color:rgba(255,255,255,0.3)">Your watchlist is empty. Start browsing movies!</p>
+      <a [routerLink]="['/movies']" class="btn-netflix mt-2" style="text-decoration:none;display:inline-block">Browse Movies</a>
+    </div>
+  }
+
+  <div class="movies-grid">
+    @for (movie of movies; track movie.title) {
+      <div class="movie-grid-card" [routerLink]="['/movies', movie.title]">
+        <img class="card-poster"
+             [src]="posters[movie.title] || 'https://via.placeholder.com/300x450/111/444?text=?'"
+             [alt]="movie.title">
+        <div class="card-gradient"></div>
+        <div class="card-content">
+          <div class="card-title">{{ movie.title }}</div>
+          @if (movie.vote_average) {
+            <div class="card-meta">
+              <span class="card-rating">⭐ {{ movie.vote_average }}</span>
+            </div>
+          }
+        </div>
+        <button class="watchlist-btn watchlist-btn-active"
+                (click)="remove(movie.title); $event.stopPropagation()">♥</button>
+      </div>
+    }
+  </div>
+</div>

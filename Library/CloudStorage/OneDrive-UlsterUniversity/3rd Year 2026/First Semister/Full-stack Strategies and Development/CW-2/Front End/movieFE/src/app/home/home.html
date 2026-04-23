@@ -1,0 +1,83 @@
+<div class="hero-carousel">
+  @for (film of heroFilms; track film.title; let i = $index) {
+    <div class="hero-slide" [class.active]="i === currentIndex"
+         [style.backgroundImage]="film.backdrop ? 'url(' + film.backdrop + ')' : 'none'">
+    </div>
+  }
+
+  <div class="hero-vignette"></div>
+
+  @if (heroFilms.length === 0) {
+    <div class="hero-loading">
+      <div class="nf-spinner mx-auto"></div>
+    </div>
+  }
+
+  @if (currentFilm) {
+    <div class="hero-content">
+      <div class="container">
+        @if (currentFilm.genres?.length) {
+          <div class="hero-pills">
+            @for (g of currentFilm.genres; track g) {
+              <span class="hero-pill">{{ g }}</span>
+            }
+          </div>
+        }
+        <h1 class="hero-title">{{ currentFilm.title }}</h1>
+        <div class="hero-meta">
+          <span class="hero-score">⭐ {{ currentFilm.vote_average }}</span>
+          <span class="meta-dot">·</span>
+          <span class="hero-year">{{ currentFilm.year }}</span>
+          @if (currentFilm.original_language) {
+            <span class="meta-dot">·</span>
+            <span class="hero-lang">{{ currentFilm.original_language }}</span>
+          }
+        </div>
+        @if (currentFilm.overview) {
+          <p class="hero-overview">{{ currentFilm.overview }}</p>
+        }
+        <div class="hero-actions">
+          <a [routerLink]="['/movies', currentFilm.localTitle]" class="btn-prime-play">
+            <span class="play-icon">▶</span> View Details
+          </a>
+          <a [routerLink]="['/movies']" class="btn-prime-ghost">Browse All</a>
+        </div>
+      </div>
+    </div>
+  }
+
+  <div class="hero-dots">
+    @for (film of heroFilms; track film.title; let i = $index) {
+      <button class="dot" [class.active]="i === currentIndex" (click)="goToSlide(i)"></button>
+    }
+  </div>
+</div>
+
+<section class="shelf-section page-fade">
+  <div class="container">
+    <div class="shelf-heading-row">
+      <h2 class="shelf-heading">🔥 Trending Now</h2>
+      @if (stats) {
+        <span class="shelf-count">{{ stats.total_movies | number }} titles</span>
+      }
+      <a [routerLink]="['/movies']" class="shelf-see-all">See all →</a>
+    </div>
+    <div class="shelf-track">
+      @for (movie of trendingMovies; track movie.title) {
+        <div class="shelf-card" [routerLink]="['/movies', movie.title]">
+          <div class="shelf-poster">
+            <img [src]="trendingPosters[movie.title] || 'https://via.placeholder.com/200x300/111/444?text=?'"
+                 [alt]="movie.title">
+            <div class="shelf-overlay">
+              <div class="shelf-play-btn">▶</div>
+            </div>
+          </div>
+          <div class="shelf-info">
+            <div class="shelf-name">{{ movie.title }}</div>
+            <div class="shelf-rating">⭐ {{ movie.vote_average }}</div>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>

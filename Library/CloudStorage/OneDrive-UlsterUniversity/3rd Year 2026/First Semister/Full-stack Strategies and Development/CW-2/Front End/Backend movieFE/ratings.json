@@ -1,0 +1,3202 @@
+[
+    {
+        "rating_id": 1,
+        "user_id": 4,
+        "movie_id": 9252,
+        "rating": 4,
+        "review_text": "Boring",
+        "created_at": "2025-10-18"
+    },
+    {
+        "rating_id": 2,
+        "user_id": 6,
+        "movie_id": 7229,
+        "rating": 10,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-02-13"
+    },
+    {
+        "rating_id": 3,
+        "user_id": 29,
+        "movie_id": 7,
+        "rating": 1,
+        "review_text": "Boring",
+        "created_at": "2025-05-24"
+    },
+    {
+        "rating_id": 4,
+        "user_id": 19,
+        "movie_id": 154,
+        "rating": 8,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-06-13"
+    },
+    {
+        "rating_id": 5,
+        "user_id": 12,
+        "movie_id": 6475,
+        "rating": 3,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-07-03"
+    },
+    {
+        "rating_id": 6,
+        "user_id": 16,
+        "movie_id": 6169,
+        "rating": 8,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-09-06"
+    },
+    {
+        "rating_id": 7,
+        "user_id": 5,
+        "movie_id": 4204,
+        "rating": 8,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-06-08"
+    },
+    {
+        "rating_id": 8,
+        "user_id": 8,
+        "movie_id": 2327,
+        "rating": 8,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-06-26"
+    },
+    {
+        "rating_id": 9,
+        "user_id": 26,
+        "movie_id": 9243,
+        "rating": 6,
+        "review_text": "Loved the plot",
+        "created_at": "2025-04-30"
+    },
+    {
+        "rating_id": 10,
+        "user_id": 29,
+        "movie_id": 1585,
+        "rating": 4,
+        "review_text": "Overrated",
+        "created_at": "2025-09-02"
+    },
+    {
+        "rating_id": 11,
+        "user_id": 14,
+        "movie_id": 2426,
+        "rating": 4,
+        "review_text": "Fantastic acting",
+        "created_at": "2025-10-29"
+    },
+    {
+        "rating_id": 12,
+        "user_id": 20,
+        "movie_id": 9500,
+        "rating": 6,
+        "review_text": "Best film of the year",
+        "created_at": "2025-09-09"
+    },
+    {
+        "rating_id": 13,
+        "user_id": 17,
+        "movie_id": 3159,
+        "rating": 6,
+        "review_text": "Loved the plot",
+        "created_at": "2025-04-06"
+    },
+    {
+        "rating_id": 14,
+        "user_id": 8,
+        "movie_id": 9549,
+        "rating": 9,
+        "review_text": "Boring",
+        "created_at": "2025-07-21"
+    },
+    {
+        "rating_id": 15,
+        "user_id": 19,
+        "movie_id": 1660,
+        "rating": 2,
+        "review_text": "Not for me",
+        "created_at": "2025-06-23"
+    },
+    {
+        "rating_id": 16,
+        "user_id": 15,
+        "movie_id": 2743,
+        "rating": 2,
+        "review_text": "Loved the plot",
+        "created_at": "2025-02-22"
+    },
+    {
+        "rating_id": 17,
+        "user_id": 1,
+        "movie_id": 1557,
+        "rating": 7,
+        "review_text": "Boring",
+        "created_at": "2025-04-25"
+    },
+    {
+        "rating_id": 18,
+        "user_id": 25,
+        "movie_id": 8974,
+        "rating": 2,
+        "review_text": "Overrated",
+        "created_at": "2025-04-05"
+    },
+    {
+        "rating_id": 19,
+        "user_id": 7,
+        "movie_id": 2290,
+        "rating": 10,
+        "review_text": "Worth watching",
+        "created_at": "2025-02-07"
+    },
+    {
+        "rating_id": 20,
+        "user_id": 6,
+        "movie_id": 3449,
+        "rating": 8,
+        "review_text": "Could be better",
+        "created_at": "2025-11-05"
+    },
+    {
+        "rating_id": 21,
+        "user_id": 12,
+        "movie_id": 168,
+        "rating": 7,
+        "review_text": "Could be better",
+        "created_at": "2025-06-12"
+    },
+    {
+        "rating_id": 22,
+        "user_id": 22,
+        "movie_id": 1113,
+        "rating": 10,
+        "review_text": "Overrated",
+        "created_at": "2025-10-15"
+    },
+    {
+        "rating_id": 23,
+        "user_id": 4,
+        "movie_id": 9643,
+        "rating": 9,
+        "review_text": "Worth watching",
+        "created_at": "2025-07-30"
+    },
+    {
+        "rating_id": 24,
+        "user_id": 17,
+        "movie_id": 6861,
+        "rating": 10,
+        "review_text": "Overrated",
+        "created_at": "2025-10-06"
+    },
+    {
+        "rating_id": 25,
+        "user_id": 2,
+        "movie_id": 2565,
+        "rating": 2,
+        "review_text": "Fantastic acting",
+        "created_at": "2025-10-03"
+    },
+    {
+        "rating_id": 26,
+        "user_id": 10,
+        "movie_id": 1459,
+        "rating": 1,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-01-23"
+    },
+    {
+        "rating_id": 27,
+        "user_id": 25,
+        "movie_id": 3371,
+        "rating": 1,
+        "review_text": "Could be better",
+        "created_at": "2025-06-26"
+    },
+    {
+        "rating_id": 28,
+        "user_id": 28,
+        "movie_id": 9096,
+        "rating": 9,
+        "review_text": "Great movie!",
+        "created_at": "2025-12-17"
+    },
+    {
+        "rating_id": 29,
+        "user_id": 6,
+        "movie_id": 3378,
+        "rating": 2,
+        "review_text": "Boring",
+        "created_at": "2025-12-30"
+    },
+    {
+        "rating_id": 30,
+        "user_id": 17,
+        "movie_id": 6409,
+        "rating": 6,
+        "review_text": "Boring",
+        "created_at": "2025-03-17"
+    },
+    {
+        "rating_id": 31,
+        "user_id": 7,
+        "movie_id": 7400,
+        "rating": 7,
+        "review_text": "Worth watching",
+        "created_at": "2025-08-02"
+    },
+    {
+        "rating_id": 32,
+        "user_id": 20,
+        "movie_id": 7824,
+        "rating": 8,
+        "review_text": "Overrated",
+        "created_at": "2025-07-04"
+    },
+    {
+        "rating_id": 33,
+        "user_id": 12,
+        "movie_id": 4346,
+        "rating": 8,
+        "review_text": "Overrated",
+        "created_at": "2025-01-28"
+    },
+    {
+        "rating_id": 34,
+        "user_id": 20,
+        "movie_id": 4779,
+        "rating": 10,
+        "review_text": "Not for me",
+        "created_at": "2025-08-13"
+    },
+    {
+        "rating_id": 35,
+        "user_id": 17,
+        "movie_id": 6337,
+        "rating": 9,
+        "review_text": "Not for me",
+        "created_at": "2025-11-09"
+    },
+    {
+        "rating_id": 36,
+        "user_id": 15,
+        "movie_id": 3427,
+        "rating": 4,
+        "review_text": "Great movie!",
+        "created_at": "2025-07-26"
+    },
+    {
+        "rating_id": 37,
+        "user_id": 16,
+        "movie_id": 4104,
+        "rating": 1,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-01-15"
+    },
+    {
+        "rating_id": 38,
+        "user_id": 7,
+        "movie_id": 977,
+        "rating": 4,
+        "review_text": "Great movie!",
+        "created_at": "2025-09-09"
+    },
+    {
+        "rating_id": 39,
+        "user_id": 27,
+        "movie_id": 8961,
+        "rating": 7,
+        "review_text": "Great movie!",
+        "created_at": "2025-03-06"
+    },
+    {
+        "rating_id": 40,
+        "user_id": 26,
+        "movie_id": 5260,
+        "rating": 6,
+        "review_text": "Not for me",
+        "created_at": "2025-02-08"
+    },
+    {
+        "rating_id": 41,
+        "user_id": 25,
+        "movie_id": 454,
+        "rating": 10,
+        "review_text": "Worth watching",
+        "created_at": "2025-04-30"
+    },
+    {
+        "rating_id": 42,
+        "user_id": 28,
+        "movie_id": 3297,
+        "rating": 6,
+        "review_text": "Overrated",
+        "created_at": "2025-03-05"
+    },
+    {
+        "rating_id": 43,
+        "user_id": 30,
+        "movie_id": 298,
+        "rating": 1,
+        "review_text": "Boring",
+        "created_at": "2025-11-02"
+    },
+    {
+        "rating_id": 44,
+        "user_id": 5,
+        "movie_id": 3746,
+        "rating": 5,
+        "review_text": "Best film of the year",
+        "created_at": "2025-04-02"
+    },
+    {
+        "rating_id": 45,
+        "user_id": 15,
+        "movie_id": 7497,
+        "rating": 8,
+        "review_text": "Best film of the year",
+        "created_at": "2025-05-12"
+    },
+    {
+        "rating_id": 46,
+        "user_id": 7,
+        "movie_id": 5041,
+        "rating": 8,
+        "review_text": "Boring",
+        "created_at": "2025-10-23"
+    },
+    {
+        "rating_id": 47,
+        "user_id": 1,
+        "movie_id": 2190,
+        "rating": 4,
+        "review_text": "Overrated",
+        "created_at": "2025-07-09"
+    },
+    {
+        "rating_id": 48,
+        "user_id": 12,
+        "movie_id": 8492,
+        "rating": 6,
+        "review_text": "Not for me",
+        "created_at": "2025-09-08"
+    },
+    {
+        "rating_id": 49,
+        "user_id": 30,
+        "movie_id": 8410,
+        "rating": 10,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-10-17"
+    },
+    {
+        "rating_id": 50,
+        "user_id": 30,
+        "movie_id": 5337,
+        "rating": 2,
+        "review_text": "Loved the plot",
+        "created_at": "2025-01-21"
+    },
+    {
+        "rating_id": 51,
+        "user_id": 30,
+        "movie_id": 5540,
+        "rating": 3,
+        "review_text": "Great movie!",
+        "created_at": "2025-01-02"
+    },
+    {
+        "rating_id": 52,
+        "user_id": 26,
+        "movie_id": 5182,
+        "rating": 4,
+        "review_text": "Could be better",
+        "created_at": "2025-04-06"
+    },
+    {
+        "rating_id": 53,
+        "user_id": 18,
+        "movie_id": 7968,
+        "rating": 3,
+        "review_text": "Could be better",
+        "created_at": "2025-06-30"
+    },
+    {
+        "rating_id": 54,
+        "user_id": 23,
+        "movie_id": 2504,
+        "rating": 5,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-06-24"
+    },
+    {
+        "rating_id": 55,
+        "user_id": 17,
+        "movie_id": 6366,
+        "rating": 4,
+        "review_text": "Loved the plot",
+        "created_at": "2025-01-10"
+    },
+    {
+        "rating_id": 56,
+        "user_id": 17,
+        "movie_id": 9974,
+        "rating": 3,
+        "review_text": "Worth watching",
+        "created_at": "2025-04-24"
+    },
+    {
+        "rating_id": 57,
+        "user_id": 21,
+        "movie_id": 5347,
+        "rating": 2,
+        "review_text": "Great movie!",
+        "created_at": "2025-11-18"
+    },
+    {
+        "rating_id": 58,
+        "user_id": 9,
+        "movie_id": 2375,
+        "rating": 5,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-05-13"
+    },
+    {
+        "rating_id": 59,
+        "user_id": 6,
+        "movie_id": 5828,
+        "rating": 1,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-11-28"
+    },
+    {
+        "rating_id": 60,
+        "user_id": 6,
+        "movie_id": 4273,
+        "rating": 1,
+        "review_text": "Great movie!",
+        "created_at": "2025-09-11"
+    },
+    {
+        "rating_id": 61,
+        "user_id": 25,
+        "movie_id": 978,
+        "rating": 4,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-05-30"
+    },
+    {
+        "rating_id": 62,
+        "user_id": 22,
+        "movie_id": 878,
+        "rating": 2,
+        "review_text": "Loved the plot",
+        "created_at": "2025-04-25"
+    },
+    {
+        "rating_id": 63,
+        "user_id": 8,
+        "movie_id": 6952,
+        "rating": 7,
+        "review_text": "Must-see",
+        "created_at": "2025-10-07"
+    },
+    {
+        "rating_id": 64,
+        "user_id": 11,
+        "movie_id": 4052,
+        "rating": 3,
+        "review_text": "Could be better",
+        "created_at": "2025-04-28"
+    },
+    {
+        "rating_id": 65,
+        "user_id": 26,
+        "movie_id": 6686,
+        "rating": 7,
+        "review_text": "Worth watching",
+        "created_at": "2025-05-15"
+    },
+    {
+        "rating_id": 66,
+        "user_id": 20,
+        "movie_id": 3398,
+        "rating": 2,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-12-11"
+    },
+    {
+        "rating_id": 67,
+        "user_id": 23,
+        "movie_id": 1522,
+        "rating": 1,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-02-05"
+    },
+    {
+        "rating_id": 68,
+        "user_id": 5,
+        "movie_id": 3628,
+        "rating": 4,
+        "review_text": "Best film of the year",
+        "created_at": "2025-04-18"
+    },
+    {
+        "rating_id": 69,
+        "user_id": 23,
+        "movie_id": 7213,
+        "rating": 7,
+        "review_text": "Worth watching",
+        "created_at": "2025-05-09"
+    },
+    {
+        "rating_id": 70,
+        "user_id": 25,
+        "movie_id": 2718,
+        "rating": 6,
+        "review_text": "Fantastic acting",
+        "created_at": "2025-11-14"
+    },
+    {
+        "rating_id": 71,
+        "user_id": 1,
+        "movie_id": 8797,
+        "rating": 3,
+        "review_text": "Fantastic acting",
+        "created_at": "2025-06-27"
+    },
+    {
+        "rating_id": 72,
+        "user_id": 29,
+        "movie_id": 8508,
+        "rating": 10,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-07-25"
+    },
+    {
+        "rating_id": 73,
+        "user_id": 30,
+        "movie_id": 918,
+        "rating": 7,
+        "review_text": "Worth watching",
+        "created_at": "2025-08-02"
+    },
+    {
+        "rating_id": 74,
+        "user_id": 29,
+        "movie_id": 2532,
+        "rating": 10,
+        "review_text": "Great movie!",
+        "created_at": "2025-07-12"
+    },
+    {
+        "rating_id": 75,
+        "user_id": 27,
+        "movie_id": 9505,
+        "rating": 2,
+        "review_text": "Loved the plot",
+        "created_at": "2025-07-19"
+    },
+    {
+        "rating_id": 76,
+        "user_id": 30,
+        "movie_id": 7043,
+        "rating": 7,
+        "review_text": "Fantastic acting",
+        "created_at": "2025-03-14"
+    },
+    {
+        "rating_id": 77,
+        "user_id": 22,
+        "movie_id": 5321,
+        "rating": 7,
+        "review_text": "Loved the plot",
+        "created_at": "2025-04-28"
+    },
+    {
+        "rating_id": 78,
+        "user_id": 7,
+        "movie_id": 8094,
+        "rating": 8,
+        "review_text": "Not for me",
+        "created_at": "2025-11-26"
+    },
+    {
+        "rating_id": 79,
+        "user_id": 15,
+        "movie_id": 2002,
+        "rating": 10,
+        "review_text": "Not for me",
+        "created_at": "2025-05-29"
+    },
+    {
+        "rating_id": 80,
+        "user_id": 6,
+        "movie_id": 1483,
+        "rating": 10,
+        "review_text": "Fantastic acting",
+        "created_at": "2025-12-05"
+    },
+    {
+        "rating_id": 81,
+        "user_id": 25,
+        "movie_id": 958,
+        "rating": 2,
+        "review_text": "Fantastic acting",
+        "created_at": "2025-09-25"
+    },
+    {
+        "rating_id": 82,
+        "user_id": 6,
+        "movie_id": 7713,
+        "rating": 5,
+        "review_text": "Boring",
+        "created_at": "2025-07-26"
+    },
+    {
+        "rating_id": 83,
+        "user_id": 6,
+        "movie_id": 8589,
+        "rating": 9,
+        "review_text": "Fantastic acting",
+        "created_at": "2025-09-09"
+    },
+    {
+        "rating_id": 84,
+        "user_id": 14,
+        "movie_id": 5893,
+        "rating": 3,
+        "review_text": "Great movie!",
+        "created_at": "2025-03-28"
+    },
+    {
+        "rating_id": 85,
+        "user_id": 9,
+        "movie_id": 4813,
+        "rating": 9,
+        "review_text": "Could be better",
+        "created_at": "2025-12-09"
+    },
+    {
+        "rating_id": 86,
+        "user_id": 10,
+        "movie_id": 7857,
+        "rating": 9,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-11-25"
+    },
+    {
+        "rating_id": 87,
+        "user_id": 8,
+        "movie_id": 2087,
+        "rating": 5,
+        "review_text": "Overrated",
+        "created_at": "2025-10-25"
+    },
+    {
+        "rating_id": 88,
+        "user_id": 24,
+        "movie_id": 6488,
+        "rating": 5,
+        "review_text": "Must-see",
+        "created_at": "2025-05-24"
+    },
+    {
+        "rating_id": 89,
+        "user_id": 26,
+        "movie_id": 7773,
+        "rating": 6,
+        "review_text": "Must-see",
+        "created_at": "2025-09-17"
+    },
+    {
+        "rating_id": 90,
+        "user_id": 3,
+        "movie_id": 923,
+        "rating": 2,
+        "review_text": "Best film of the year",
+        "created_at": "2025-03-17"
+    },
+    {
+        "rating_id": 91,
+        "user_id": 25,
+        "movie_id": 7632,
+        "rating": 2,
+        "review_text": "Boring",
+        "created_at": "2025-05-13"
+    },
+    {
+        "rating_id": 92,
+        "user_id": 7,
+        "movie_id": 5681,
+        "rating": 7,
+        "review_text": "Not for me",
+        "created_at": "2025-12-31"
+    },
+    {
+        "rating_id": 93,
+        "user_id": 5,
+        "movie_id": 1816,
+        "rating": 4,
+        "review_text": "Boring",
+        "created_at": "2025-10-24"
+    },
+    {
+        "rating_id": 94,
+        "user_id": 17,
+        "movie_id": 968,
+        "rating": 2,
+        "review_text": "Loved the plot",
+        "created_at": "2025-12-27"
+    },
+    {
+        "rating_id": 95,
+        "user_id": 26,
+        "movie_id": 1962,
+        "rating": 3,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-10-25"
+    },
+    {
+        "rating_id": 96,
+        "user_id": 5,
+        "movie_id": 1059,
+        "rating": 7,
+        "review_text": "Not for me",
+        "created_at": "2025-01-08"
+    },
+    {
+        "rating_id": 97,
+        "user_id": 20,
+        "movie_id": 5137,
+        "rating": 4,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-12-25"
+    },
+    {
+        "rating_id": 98,
+        "user_id": 22,
+        "movie_id": 9541,
+        "rating": 2,
+        "review_text": "Worth watching",
+        "created_at": "2025-03-17"
+    },
+    {
+        "rating_id": 99,
+        "user_id": 20,
+        "movie_id": 6463,
+        "rating": 7,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-07-30"
+    },
+    {
+        "rating_id": 100,
+        "user_id": 30,
+        "movie_id": 5579,
+        "rating": 4,
+        "review_text": "Overrated",
+        "created_at": "2025-11-14"
+    },
+    {
+        "rating_id": 101,
+        "user_id": 27,
+        "movie_id": 3106,
+        "rating": 3,
+        "review_text": "Not for me",
+        "created_at": "2025-06-08"
+    },
+    {
+        "rating_id": 102,
+        "user_id": 21,
+        "movie_id": 9376,
+        "rating": 4,
+        "review_text": "Could be better",
+        "created_at": "2025-09-12"
+    },
+    {
+        "rating_id": 103,
+        "user_id": 3,
+        "movie_id": 7659,
+        "rating": 6,
+        "review_text": "Fantastic acting",
+        "created_at": "2025-12-02"
+    },
+    {
+        "rating_id": 104,
+        "user_id": 27,
+        "movie_id": 4603,
+        "rating": 7,
+        "review_text": "Not for me",
+        "created_at": "2025-07-09"
+    },
+    {
+        "rating_id": 105,
+        "user_id": 9,
+        "movie_id": 7750,
+        "rating": 8,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-07-26"
+    },
+    {
+        "rating_id": 106,
+        "user_id": 26,
+        "movie_id": 3700,
+        "rating": 8,
+        "review_text": "Not for me",
+        "created_at": "2025-05-03"
+    },
+    {
+        "rating_id": 107,
+        "user_id": 21,
+        "movie_id": 4087,
+        "rating": 3,
+        "review_text": "Could be better",
+        "created_at": "2025-07-19"
+    },
+    {
+        "rating_id": 108,
+        "user_id": 16,
+        "movie_id": 1038,
+        "rating": 10,
+        "review_text": "Worth watching",
+        "created_at": "2025-10-07"
+    },
+    {
+        "rating_id": 109,
+        "user_id": 14,
+        "movie_id": 3787,
+        "rating": 10,
+        "review_text": "Must-see",
+        "created_at": "2025-02-24"
+    },
+    {
+        "rating_id": 110,
+        "user_id": 22,
+        "movie_id": 6055,
+        "rating": 3,
+        "review_text": "Must-see",
+        "created_at": "2025-04-14"
+    },
+    {
+        "rating_id": 111,
+        "user_id": 8,
+        "movie_id": 6349,
+        "rating": 5,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-08-19"
+    },
+    {
+        "rating_id": 112,
+        "user_id": 1,
+        "movie_id": 5940,
+        "rating": 10,
+        "review_text": "Best film of the year",
+        "created_at": "2025-07-02"
+    },
+    {
+        "rating_id": 113,
+        "user_id": 20,
+        "movie_id": 8801,
+        "rating": 10,
+        "review_text": "Could be better",
+        "created_at": "2025-01-10"
+    },
+    {
+        "rating_id": 114,
+        "user_id": 2,
+        "movie_id": 6215,
+        "rating": 7,
+        "review_text": "Best film of the year",
+        "created_at": "2025-03-30"
+    },
+    {
+        "rating_id": 115,
+        "user_id": 29,
+        "movie_id": 1617,
+        "rating": 8,
+        "review_text": "Best film of the year",
+        "created_at": "2025-09-01"
+    },
+    {
+        "rating_id": 116,
+        "user_id": 23,
+        "movie_id": 3320,
+        "rating": 9,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-01-27"
+    },
+    {
+        "rating_id": 117,
+        "user_id": 10,
+        "movie_id": 1019,
+        "rating": 1,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-05-07"
+    },
+    {
+        "rating_id": 118,
+        "user_id": 17,
+        "movie_id": 5223,
+        "rating": 8,
+        "review_text": "Must-see",
+        "created_at": "2025-04-04"
+    },
+    {
+        "rating_id": 119,
+        "user_id": 9,
+        "movie_id": 6847,
+        "rating": 9,
+        "review_text": "Fantastic acting",
+        "created_at": "2025-10-06"
+    },
+    {
+        "rating_id": 120,
+        "user_id": 13,
+        "movie_id": 5317,
+        "rating": 7,
+        "review_text": "Best film of the year",
+        "created_at": "2025-09-16"
+    },
+    {
+        "rating_id": 121,
+        "user_id": 1,
+        "movie_id": 555,
+        "rating": 7,
+        "review_text": "Boring",
+        "created_at": "2025-06-28"
+    },
+    {
+        "rating_id": 122,
+        "user_id": 11,
+        "movie_id": 7428,
+        "rating": 7,
+        "review_text": "Must-see",
+        "created_at": "2025-09-01"
+    },
+    {
+        "rating_id": 123,
+        "user_id": 11,
+        "movie_id": 6839,
+        "rating": 1,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-01-09"
+    },
+    {
+        "rating_id": 124,
+        "user_id": 18,
+        "movie_id": 8260,
+        "rating": 6,
+        "review_text": "Worth watching",
+        "created_at": "2025-02-17"
+    },
+    {
+        "rating_id": 125,
+        "user_id": 4,
+        "movie_id": 9331,
+        "rating": 10,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-12-01"
+    },
+    {
+        "rating_id": 126,
+        "user_id": 13,
+        "movie_id": 8939,
+        "rating": 3,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-05-16"
+    },
+    {
+        "rating_id": 127,
+        "user_id": 24,
+        "movie_id": 2589,
+        "rating": 9,
+        "review_text": "Loved the plot",
+        "created_at": "2025-06-10"
+    },
+    {
+        "rating_id": 128,
+        "user_id": 3,
+        "movie_id": 416,
+        "rating": 2,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-02-24"
+    },
+    {
+        "rating_id": 129,
+        "user_id": 1,
+        "movie_id": 6980,
+        "rating": 9,
+        "review_text": "Could be better",
+        "created_at": "2025-06-24"
+    },
+    {
+        "rating_id": 130,
+        "user_id": 16,
+        "movie_id": 2432,
+        "rating": 5,
+        "review_text": "Best film of the year",
+        "created_at": "2025-11-12"
+    },
+    {
+        "rating_id": 131,
+        "user_id": 14,
+        "movie_id": 4821,
+        "rating": 9,
+        "review_text": "Boring",
+        "created_at": "2025-04-07"
+    },
+    {
+        "rating_id": 132,
+        "user_id": 10,
+        "movie_id": 645,
+        "rating": 4,
+        "review_text": "Overrated",
+        "created_at": "2025-04-29"
+    },
+    {
+        "rating_id": 133,
+        "user_id": 23,
+        "movie_id": 5752,
+        "rating": 10,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-10-31"
+    },
+    {
+        "rating_id": 134,
+        "user_id": 28,
+        "movie_id": 7231,
+        "rating": 6,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-01-06"
+    },
+    {
+        "rating_id": 135,
+        "user_id": 14,
+        "movie_id": 1231,
+        "rating": 7,
+        "review_text": "Must-see",
+        "created_at": "2025-01-28"
+    },
+    {
+        "rating_id": 136,
+        "user_id": 10,
+        "movie_id": 8705,
+        "rating": 10,
+        "review_text": "Fantastic acting",
+        "created_at": "2025-02-05"
+    },
+    {
+        "rating_id": 137,
+        "user_id": 10,
+        "movie_id": 6885,
+        "rating": 4,
+        "review_text": "Fantastic acting",
+        "created_at": "2025-06-16"
+    },
+    {
+        "rating_id": 138,
+        "user_id": 19,
+        "movie_id": 9812,
+        "rating": 7,
+        "review_text": "Overrated",
+        "created_at": "2025-03-16"
+    },
+    {
+        "rating_id": 139,
+        "user_id": 21,
+        "movie_id": 5601,
+        "rating": 5,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-07-19"
+    },
+    {
+        "rating_id": 140,
+        "user_id": 6,
+        "movie_id": 9791,
+        "rating": 3,
+        "review_text": "Must-see",
+        "created_at": "2025-12-27"
+    },
+    {
+        "rating_id": 141,
+        "user_id": 11,
+        "movie_id": 216,
+        "rating": 2,
+        "review_text": "Boring",
+        "created_at": "2025-09-05"
+    },
+    {
+        "rating_id": 142,
+        "user_id": 3,
+        "movie_id": 744,
+        "rating": 1,
+        "review_text": "Overrated",
+        "created_at": "2025-05-22"
+    },
+    {
+        "rating_id": 143,
+        "user_id": 11,
+        "movie_id": 3317,
+        "rating": 8,
+        "review_text": "Worth watching",
+        "created_at": "2025-02-22"
+    },
+    {
+        "rating_id": 144,
+        "user_id": 28,
+        "movie_id": 6143,
+        "rating": 1,
+        "review_text": "Boring",
+        "created_at": "2025-04-07"
+    },
+    {
+        "rating_id": 145,
+        "user_id": 11,
+        "movie_id": 2737,
+        "rating": 9,
+        "review_text": "Best film of the year",
+        "created_at": "2025-09-25"
+    },
+    {
+        "rating_id": 146,
+        "user_id": 22,
+        "movie_id": 8327,
+        "rating": 2,
+        "review_text": "Fantastic acting",
+        "created_at": "2025-12-02"
+    },
+    {
+        "rating_id": 147,
+        "user_id": 7,
+        "movie_id": 7093,
+        "rating": 1,
+        "review_text": "Great movie!",
+        "created_at": "2025-03-26"
+    },
+    {
+        "rating_id": 148,
+        "user_id": 6,
+        "movie_id": 1064,
+        "rating": 5,
+        "review_text": "Fantastic acting",
+        "created_at": "2025-07-02"
+    },
+    {
+        "rating_id": 149,
+        "user_id": 22,
+        "movie_id": 7027,
+        "rating": 3,
+        "review_text": "Great movie!",
+        "created_at": "2025-04-02"
+    },
+    {
+        "rating_id": 150,
+        "user_id": 29,
+        "movie_id": 9123,
+        "rating": 5,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-07-27"
+    },
+    {
+        "rating_id": 151,
+        "user_id": 1,
+        "movie_id": 8627,
+        "rating": 1,
+        "review_text": "Boring",
+        "created_at": "2025-08-16"
+    },
+    {
+        "rating_id": 152,
+        "user_id": 9,
+        "movie_id": 8305,
+        "rating": 6,
+        "review_text": "Fantastic acting",
+        "created_at": "2025-02-12"
+    },
+    {
+        "rating_id": 153,
+        "user_id": 12,
+        "movie_id": 1838,
+        "rating": 4,
+        "review_text": "Could be better",
+        "created_at": "2025-07-08"
+    },
+    {
+        "rating_id": 154,
+        "user_id": 3,
+        "movie_id": 6826,
+        "rating": 3,
+        "review_text": "Fantastic acting",
+        "created_at": "2025-02-02"
+    },
+    {
+        "rating_id": 155,
+        "user_id": 13,
+        "movie_id": 8305,
+        "rating": 10,
+        "review_text": "Must-see",
+        "created_at": "2025-08-28"
+    },
+    {
+        "rating_id": 156,
+        "user_id": 18,
+        "movie_id": 207,
+        "rating": 10,
+        "review_text": "Not for me",
+        "created_at": "2025-03-19"
+    },
+    {
+        "rating_id": 157,
+        "user_id": 29,
+        "movie_id": 6807,
+        "rating": 1,
+        "review_text": "Not for me",
+        "created_at": "2025-12-19"
+    },
+    {
+        "rating_id": 158,
+        "user_id": 4,
+        "movie_id": 9126,
+        "rating": 6,
+        "review_text": "Best film of the year",
+        "created_at": "2025-01-06"
+    },
+    {
+        "rating_id": 159,
+        "user_id": 3,
+        "movie_id": 6238,
+        "rating": 5,
+        "review_text": "Loved the plot",
+        "created_at": "2025-04-03"
+    },
+    {
+        "rating_id": 160,
+        "user_id": 21,
+        "movie_id": 4733,
+        "rating": 5,
+        "review_text": "Overrated",
+        "created_at": "2025-03-02"
+    },
+    {
+        "rating_id": 161,
+        "user_id": 24,
+        "movie_id": 7570,
+        "rating": 2,
+        "review_text": "Fantastic acting",
+        "created_at": "2025-06-25"
+    },
+    {
+        "rating_id": 162,
+        "user_id": 12,
+        "movie_id": 2508,
+        "rating": 2,
+        "review_text": "Great movie!",
+        "created_at": "2025-09-05"
+    },
+    {
+        "rating_id": 163,
+        "user_id": 15,
+        "movie_id": 9486,
+        "rating": 3,
+        "review_text": "Not for me",
+        "created_at": "2025-08-04"
+    },
+    {
+        "rating_id": 164,
+        "user_id": 27,
+        "movie_id": 8917,
+        "rating": 8,
+        "review_text": "Best film of the year",
+        "created_at": "2025-09-23"
+    },
+    {
+        "rating_id": 165,
+        "user_id": 21,
+        "movie_id": 5989,
+        "rating": 8,
+        "review_text": "Fantastic acting",
+        "created_at": "2025-08-14"
+    },
+    {
+        "rating_id": 166,
+        "user_id": 9,
+        "movie_id": 294,
+        "rating": 4,
+        "review_text": "Great movie!",
+        "created_at": "2025-09-08"
+    },
+    {
+        "rating_id": 167,
+        "user_id": 10,
+        "movie_id": 7684,
+        "rating": 8,
+        "review_text": "Overrated",
+        "created_at": "2025-11-06"
+    },
+    {
+        "rating_id": 168,
+        "user_id": 17,
+        "movie_id": 8186,
+        "rating": 1,
+        "review_text": "Must-see",
+        "created_at": "2025-06-03"
+    },
+    {
+        "rating_id": 169,
+        "user_id": 23,
+        "movie_id": 3858,
+        "rating": 9,
+        "review_text": "Not for me",
+        "created_at": "2025-05-03"
+    },
+    {
+        "rating_id": 170,
+        "user_id": 10,
+        "movie_id": 9918,
+        "rating": 5,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-04-25"
+    },
+    {
+        "rating_id": 171,
+        "user_id": 22,
+        "movie_id": 2458,
+        "rating": 3,
+        "review_text": "Great movie!",
+        "created_at": "2025-11-17"
+    },
+    {
+        "rating_id": 172,
+        "user_id": 14,
+        "movie_id": 4116,
+        "rating": 7,
+        "review_text": "Must-see",
+        "created_at": "2025-05-17"
+    },
+    {
+        "rating_id": 173,
+        "user_id": 2,
+        "movie_id": 3237,
+        "rating": 2,
+        "review_text": "Boring",
+        "created_at": "2025-02-02"
+    },
+    {
+        "rating_id": 174,
+        "user_id": 2,
+        "movie_id": 1840,
+        "rating": 2,
+        "review_text": "Worth watching",
+        "created_at": "2025-07-25"
+    },
+    {
+        "rating_id": 175,
+        "user_id": 23,
+        "movie_id": 51,
+        "rating": 2,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-08-28"
+    },
+    {
+        "rating_id": 176,
+        "user_id": 3,
+        "movie_id": 3979,
+        "rating": 8,
+        "review_text": "Must-see",
+        "created_at": "2025-03-07"
+    },
+    {
+        "rating_id": 177,
+        "user_id": 26,
+        "movie_id": 1968,
+        "rating": 8,
+        "review_text": "Not for me",
+        "created_at": "2025-08-04"
+    },
+    {
+        "rating_id": 178,
+        "user_id": 20,
+        "movie_id": 6853,
+        "rating": 1,
+        "review_text": "Could be better",
+        "created_at": "2025-03-03"
+    },
+    {
+        "rating_id": 179,
+        "user_id": 1,
+        "movie_id": 9102,
+        "rating": 2,
+        "review_text": "Great movie!",
+        "created_at": "2025-11-13"
+    },
+    {
+        "rating_id": 180,
+        "user_id": 15,
+        "movie_id": 1324,
+        "rating": 8,
+        "review_text": "Not for me",
+        "created_at": "2025-12-21"
+    },
+    {
+        "rating_id": 181,
+        "user_id": 12,
+        "movie_id": 4290,
+        "rating": 1,
+        "review_text": "Loved the plot",
+        "created_at": "2025-12-08"
+    },
+    {
+        "rating_id": 182,
+        "user_id": 7,
+        "movie_id": 291,
+        "rating": 10,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-08-24"
+    },
+    {
+        "rating_id": 183,
+        "user_id": 24,
+        "movie_id": 2691,
+        "rating": 1,
+        "review_text": "Great movie!",
+        "created_at": "2025-09-03"
+    },
+    {
+        "rating_id": 184,
+        "user_id": 30,
+        "movie_id": 6486,
+        "rating": 10,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-09-07"
+    },
+    {
+        "rating_id": 185,
+        "user_id": 1,
+        "movie_id": 7704,
+        "rating": 7,
+        "review_text": "Great movie!",
+        "created_at": "2025-11-15"
+    },
+    {
+        "rating_id": 186,
+        "user_id": 1,
+        "movie_id": 4930,
+        "rating": 4,
+        "review_text": "Must-see",
+        "created_at": "2025-10-16"
+    },
+    {
+        "rating_id": 187,
+        "user_id": 22,
+        "movie_id": 3508,
+        "rating": 3,
+        "review_text": "Worth watching",
+        "created_at": "2025-03-19"
+    },
+    {
+        "rating_id": 188,
+        "user_id": 24,
+        "movie_id": 8367,
+        "rating": 10,
+        "review_text": "Great movie!",
+        "created_at": "2025-11-25"
+    },
+    {
+        "rating_id": 189,
+        "user_id": 16,
+        "movie_id": 9475,
+        "rating": 1,
+        "review_text": "Fantastic acting",
+        "created_at": "2025-12-31"
+    },
+    {
+        "rating_id": 190,
+        "user_id": 8,
+        "movie_id": 2287,
+        "rating": 5,
+        "review_text": "Could be better",
+        "created_at": "2025-04-29"
+    },
+    {
+        "rating_id": 191,
+        "user_id": 26,
+        "movie_id": 4900,
+        "rating": 5,
+        "review_text": "Not for me",
+        "created_at": "2025-10-15"
+    },
+    {
+        "rating_id": 192,
+        "user_id": 27,
+        "movie_id": 8625,
+        "rating": 3,
+        "review_text": "Fantastic acting",
+        "created_at": "2025-12-24"
+    },
+    {
+        "rating_id": 193,
+        "user_id": 9,
+        "movie_id": 3329,
+        "rating": 2,
+        "review_text": "Great movie!",
+        "created_at": "2025-02-01"
+    },
+    {
+        "rating_id": 194,
+        "user_id": 9,
+        "movie_id": 2537,
+        "rating": 7,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-03-13"
+    },
+    {
+        "rating_id": 195,
+        "user_id": 9,
+        "movie_id": 2332,
+        "rating": 10,
+        "review_text": "Worth watching",
+        "created_at": "2025-10-25"
+    },
+    {
+        "rating_id": 196,
+        "user_id": 21,
+        "movie_id": 782,
+        "rating": 3,
+        "review_text": "Boring",
+        "created_at": "2025-07-02"
+    },
+    {
+        "rating_id": 197,
+        "user_id": 20,
+        "movie_id": 8298,
+        "rating": 2,
+        "review_text": "Best film of the year",
+        "created_at": "2025-07-17"
+    },
+    {
+        "rating_id": 198,
+        "user_id": 21,
+        "movie_id": 7891,
+        "rating": 2,
+        "review_text": "Fantastic acting",
+        "created_at": "2025-05-04"
+    },
+    {
+        "rating_id": 199,
+        "user_id": 17,
+        "movie_id": 3278,
+        "rating": 2,
+        "review_text": "Overrated",
+        "created_at": "2025-06-16"
+    },
+    {
+        "rating_id": 200,
+        "user_id": 6,
+        "movie_id": 4961,
+        "rating": 10,
+        "review_text": "Overrated",
+        "created_at": "2025-01-07"
+    },
+    {
+        "rating_id": 201,
+        "user_id": 17,
+        "movie_id": 5221,
+        "rating": 5,
+        "review_text": "Great movie!",
+        "created_at": "2025-06-04"
+    },
+    {
+        "rating_id": 202,
+        "user_id": 3,
+        "movie_id": 9552,
+        "rating": 3,
+        "review_text": "Must-see",
+        "created_at": "2025-08-08"
+    },
+    {
+        "rating_id": 203,
+        "user_id": 18,
+        "movie_id": 1955,
+        "rating": 6,
+        "review_text": "Could be better",
+        "created_at": "2025-03-30"
+    },
+    {
+        "rating_id": 204,
+        "user_id": 21,
+        "movie_id": 4890,
+        "rating": 1,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-05-23"
+    },
+    {
+        "rating_id": 205,
+        "user_id": 9,
+        "movie_id": 7298,
+        "rating": 8,
+        "review_text": "Best film of the year",
+        "created_at": "2025-04-26"
+    },
+    {
+        "rating_id": 206,
+        "user_id": 6,
+        "movie_id": 9017,
+        "rating": 3,
+        "review_text": "Worth watching",
+        "created_at": "2025-11-07"
+    },
+    {
+        "rating_id": 207,
+        "user_id": 16,
+        "movie_id": 2447,
+        "rating": 9,
+        "review_text": "Not for me",
+        "created_at": "2025-01-26"
+    },
+    {
+        "rating_id": 208,
+        "user_id": 26,
+        "movie_id": 6639,
+        "rating": 9,
+        "review_text": "Could be better",
+        "created_at": "2025-05-15"
+    },
+    {
+        "rating_id": 209,
+        "user_id": 11,
+        "movie_id": 2547,
+        "rating": 2,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-03-22"
+    },
+    {
+        "rating_id": 210,
+        "user_id": 7,
+        "movie_id": 8570,
+        "rating": 10,
+        "review_text": "Best film of the year",
+        "created_at": "2025-10-09"
+    },
+    {
+        "rating_id": 211,
+        "user_id": 7,
+        "movie_id": 6885,
+        "rating": 6,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-03-22"
+    },
+    {
+        "rating_id": 212,
+        "user_id": 21,
+        "movie_id": 2864,
+        "rating": 7,
+        "review_text": "Boring",
+        "created_at": "2025-05-22"
+    },
+    {
+        "rating_id": 213,
+        "user_id": 7,
+        "movie_id": 1753,
+        "rating": 2,
+        "review_text": "Fantastic acting",
+        "created_at": "2025-12-09"
+    },
+    {
+        "rating_id": 214,
+        "user_id": 2,
+        "movie_id": 4416,
+        "rating": 3,
+        "review_text": "Loved the plot",
+        "created_at": "2025-08-07"
+    },
+    {
+        "rating_id": 215,
+        "user_id": 14,
+        "movie_id": 1681,
+        "rating": 10,
+        "review_text": "Overrated",
+        "created_at": "2025-10-17"
+    },
+    {
+        "rating_id": 216,
+        "user_id": 6,
+        "movie_id": 872,
+        "rating": 10,
+        "review_text": "Must-see",
+        "created_at": "2025-11-17"
+    },
+    {
+        "rating_id": 217,
+        "user_id": 13,
+        "movie_id": 9391,
+        "rating": 7,
+        "review_text": "Great movie!",
+        "created_at": "2025-04-08"
+    },
+    {
+        "rating_id": 218,
+        "user_id": 20,
+        "movie_id": 8956,
+        "rating": 8,
+        "review_text": "Loved the plot",
+        "created_at": "2025-12-01"
+    },
+    {
+        "rating_id": 219,
+        "user_id": 10,
+        "movie_id": 342,
+        "rating": 8,
+        "review_text": "Great movie!",
+        "created_at": "2025-06-01"
+    },
+    {
+        "rating_id": 220,
+        "user_id": 7,
+        "movie_id": 389,
+        "rating": 8,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-07-07"
+    },
+    {
+        "rating_id": 221,
+        "user_id": 6,
+        "movie_id": 8381,
+        "rating": 4,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-08-06"
+    },
+    {
+        "rating_id": 222,
+        "user_id": 13,
+        "movie_id": 2579,
+        "rating": 3,
+        "review_text": "Overrated",
+        "created_at": "2025-12-10"
+    },
+    {
+        "rating_id": 223,
+        "user_id": 30,
+        "movie_id": 9401,
+        "rating": 5,
+        "review_text": "Boring",
+        "created_at": "2025-06-23"
+    },
+    {
+        "rating_id": 224,
+        "user_id": 27,
+        "movie_id": 6378,
+        "rating": 7,
+        "review_text": "Overrated",
+        "created_at": "2025-08-09"
+    },
+    {
+        "rating_id": 225,
+        "user_id": 10,
+        "movie_id": 6052,
+        "rating": 8,
+        "review_text": "Not for me",
+        "created_at": "2025-04-03"
+    },
+    {
+        "rating_id": 226,
+        "user_id": 5,
+        "movie_id": 5073,
+        "rating": 6,
+        "review_text": "Overrated",
+        "created_at": "2025-04-25"
+    },
+    {
+        "rating_id": 227,
+        "user_id": 17,
+        "movie_id": 5275,
+        "rating": 5,
+        "review_text": "Fantastic acting",
+        "created_at": "2025-07-21"
+    },
+    {
+        "rating_id": 228,
+        "user_id": 14,
+        "movie_id": 1629,
+        "rating": 8,
+        "review_text": "Great movie!",
+        "created_at": "2025-11-08"
+    },
+    {
+        "rating_id": 229,
+        "user_id": 10,
+        "movie_id": 466,
+        "rating": 2,
+        "review_text": "Fantastic acting",
+        "created_at": "2025-05-27"
+    },
+    {
+        "rating_id": 230,
+        "user_id": 25,
+        "movie_id": 4710,
+        "rating": 3,
+        "review_text": "Great movie!",
+        "created_at": "2025-04-07"
+    },
+    {
+        "rating_id": 231,
+        "user_id": 7,
+        "movie_id": 8350,
+        "rating": 2,
+        "review_text": "Not for me",
+        "created_at": "2025-11-12"
+    },
+    {
+        "rating_id": 232,
+        "user_id": 29,
+        "movie_id": 7150,
+        "rating": 2,
+        "review_text": "Worth watching",
+        "created_at": "2025-09-13"
+    },
+    {
+        "rating_id": 233,
+        "user_id": 18,
+        "movie_id": 418,
+        "rating": 6,
+        "review_text": "Must-see",
+        "created_at": "2025-03-16"
+    },
+    {
+        "rating_id": 234,
+        "user_id": 22,
+        "movie_id": 4877,
+        "rating": 6,
+        "review_text": "Boring",
+        "created_at": "2025-12-20"
+    },
+    {
+        "rating_id": 235,
+        "user_id": 14,
+        "movie_id": 1927,
+        "rating": 8,
+        "review_text": "Great movie!",
+        "created_at": "2025-05-20"
+    },
+    {
+        "rating_id": 236,
+        "user_id": 9,
+        "movie_id": 3083,
+        "rating": 3,
+        "review_text": "Worth watching",
+        "created_at": "2025-09-10"
+    },
+    {
+        "rating_id": 237,
+        "user_id": 14,
+        "movie_id": 1004,
+        "rating": 1,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-10-02"
+    },
+    {
+        "rating_id": 238,
+        "user_id": 13,
+        "movie_id": 1046,
+        "rating": 1,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-06-16"
+    },
+    {
+        "rating_id": 239,
+        "user_id": 13,
+        "movie_id": 8783,
+        "rating": 3,
+        "review_text": "Loved the plot",
+        "created_at": "2025-07-15"
+    },
+    {
+        "rating_id": 240,
+        "user_id": 20,
+        "movie_id": 4604,
+        "rating": 7,
+        "review_text": "Must-see",
+        "created_at": "2025-05-04"
+    },
+    {
+        "rating_id": 241,
+        "user_id": 20,
+        "movie_id": 5939,
+        "rating": 1,
+        "review_text": "Great movie!",
+        "created_at": "2025-03-21"
+    },
+    {
+        "rating_id": 242,
+        "user_id": 12,
+        "movie_id": 573,
+        "rating": 3,
+        "review_text": "Best film of the year",
+        "created_at": "2025-08-29"
+    },
+    {
+        "rating_id": 243,
+        "user_id": 18,
+        "movie_id": 59,
+        "rating": 2,
+        "review_text": "Boring",
+        "created_at": "2025-06-07"
+    },
+    {
+        "rating_id": 244,
+        "user_id": 17,
+        "movie_id": 2039,
+        "rating": 1,
+        "review_text": "Could be better",
+        "created_at": "2025-08-28"
+    },
+    {
+        "rating_id": 245,
+        "user_id": 5,
+        "movie_id": 8202,
+        "rating": 3,
+        "review_text": "Could be better",
+        "created_at": "2025-11-09"
+    },
+    {
+        "rating_id": 246,
+        "user_id": 18,
+        "movie_id": 3208,
+        "rating": 4,
+        "review_text": "Best film of the year",
+        "created_at": "2025-05-28"
+    },
+    {
+        "rating_id": 247,
+        "user_id": 16,
+        "movie_id": 1511,
+        "rating": 3,
+        "review_text": "Fantastic acting",
+        "created_at": "2025-12-21"
+    },
+    {
+        "rating_id": 248,
+        "user_id": 1,
+        "movie_id": 7159,
+        "rating": 10,
+        "review_text": "Boring",
+        "created_at": "2025-12-29"
+    },
+    {
+        "rating_id": 249,
+        "user_id": 26,
+        "movie_id": 5230,
+        "rating": 5,
+        "review_text": "Best film of the year",
+        "created_at": "2025-10-12"
+    },
+    {
+        "rating_id": 250,
+        "user_id": 25,
+        "movie_id": 3206,
+        "rating": 2,
+        "review_text": "Boring",
+        "created_at": "2025-05-25"
+    },
+    {
+        "rating_id": 251,
+        "user_id": 10,
+        "movie_id": 4238,
+        "rating": 9,
+        "review_text": "Loved the plot",
+        "created_at": "2025-05-07"
+    },
+    {
+        "rating_id": 252,
+        "user_id": 8,
+        "movie_id": 8998,
+        "rating": 5,
+        "review_text": "Worth watching",
+        "created_at": "2025-09-19"
+    },
+    {
+        "rating_id": 253,
+        "user_id": 8,
+        "movie_id": 4728,
+        "rating": 10,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-12-23"
+    },
+    {
+        "rating_id": 254,
+        "user_id": 4,
+        "movie_id": 4900,
+        "rating": 6,
+        "review_text": "Best film of the year",
+        "created_at": "2025-06-16"
+    },
+    {
+        "rating_id": 255,
+        "user_id": 25,
+        "movie_id": 1490,
+        "rating": 7,
+        "review_text": "Loved the plot",
+        "created_at": "2025-06-05"
+    },
+    {
+        "rating_id": 256,
+        "user_id": 10,
+        "movie_id": 9886,
+        "rating": 5,
+        "review_text": "Worth watching",
+        "created_at": "2025-11-18"
+    },
+    {
+        "rating_id": 257,
+        "user_id": 12,
+        "movie_id": 1256,
+        "rating": 8,
+        "review_text": "Boring",
+        "created_at": "2025-04-24"
+    },
+    {
+        "rating_id": 258,
+        "user_id": 22,
+        "movie_id": 2683,
+        "rating": 5,
+        "review_text": "Must-see",
+        "created_at": "2025-03-08"
+    },
+    {
+        "rating_id": 259,
+        "user_id": 8,
+        "movie_id": 9983,
+        "rating": 9,
+        "review_text": "Fantastic acting",
+        "created_at": "2025-07-10"
+    },
+    {
+        "rating_id": 260,
+        "user_id": 5,
+        "movie_id": 3525,
+        "rating": 5,
+        "review_text": "Fantastic acting",
+        "created_at": "2025-11-04"
+    },
+    {
+        "rating_id": 261,
+        "user_id": 29,
+        "movie_id": 9749,
+        "rating": 3,
+        "review_text": "Must-see",
+        "created_at": "2025-08-28"
+    },
+    {
+        "rating_id": 262,
+        "user_id": 2,
+        "movie_id": 2735,
+        "rating": 2,
+        "review_text": "Fantastic acting",
+        "created_at": "2025-09-28"
+    },
+    {
+        "rating_id": 263,
+        "user_id": 29,
+        "movie_id": 4693,
+        "rating": 10,
+        "review_text": "Loved the plot",
+        "created_at": "2025-06-22"
+    },
+    {
+        "rating_id": 264,
+        "user_id": 3,
+        "movie_id": 6461,
+        "rating": 4,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-11-28"
+    },
+    {
+        "rating_id": 265,
+        "user_id": 9,
+        "movie_id": 9776,
+        "rating": 3,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-10-02"
+    },
+    {
+        "rating_id": 266,
+        "user_id": 9,
+        "movie_id": 9055,
+        "rating": 4,
+        "review_text": "Not for me",
+        "created_at": "2025-03-07"
+    },
+    {
+        "rating_id": 267,
+        "user_id": 4,
+        "movie_id": 8236,
+        "rating": 7,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-06-05"
+    },
+    {
+        "rating_id": 268,
+        "user_id": 19,
+        "movie_id": 7278,
+        "rating": 6,
+        "review_text": "Fantastic acting",
+        "created_at": "2025-03-21"
+    },
+    {
+        "rating_id": 269,
+        "user_id": 5,
+        "movie_id": 5979,
+        "rating": 6,
+        "review_text": "Not for me",
+        "created_at": "2025-05-30"
+    },
+    {
+        "rating_id": 270,
+        "user_id": 3,
+        "movie_id": 1218,
+        "rating": 4,
+        "review_text": "Not for me",
+        "created_at": "2025-11-27"
+    },
+    {
+        "rating_id": 271,
+        "user_id": 1,
+        "movie_id": 3783,
+        "rating": 7,
+        "review_text": "Great movie!",
+        "created_at": "2025-01-04"
+    },
+    {
+        "rating_id": 272,
+        "user_id": 17,
+        "movie_id": 9846,
+        "rating": 1,
+        "review_text": "Not for me",
+        "created_at": "2025-06-28"
+    },
+    {
+        "rating_id": 273,
+        "user_id": 30,
+        "movie_id": 7068,
+        "rating": 3,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-09-27"
+    },
+    {
+        "rating_id": 274,
+        "user_id": 5,
+        "movie_id": 2642,
+        "rating": 10,
+        "review_text": "Worth watching",
+        "created_at": "2025-03-23"
+    },
+    {
+        "rating_id": 275,
+        "user_id": 9,
+        "movie_id": 3083,
+        "rating": 10,
+        "review_text": "Great movie!",
+        "created_at": "2025-09-29"
+    },
+    {
+        "rating_id": 276,
+        "user_id": 8,
+        "movie_id": 9773,
+        "rating": 9,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-05-21"
+    },
+    {
+        "rating_id": 277,
+        "user_id": 7,
+        "movie_id": 4172,
+        "rating": 9,
+        "review_text": "Overrated",
+        "created_at": "2025-08-10"
+    },
+    {
+        "rating_id": 278,
+        "user_id": 14,
+        "movie_id": 9733,
+        "rating": 1,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-09-05"
+    },
+    {
+        "rating_id": 279,
+        "user_id": 5,
+        "movie_id": 9787,
+        "rating": 6,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-09-27"
+    },
+    {
+        "rating_id": 280,
+        "user_id": 24,
+        "movie_id": 1309,
+        "rating": 6,
+        "review_text": "Loved the plot",
+        "created_at": "2025-06-08"
+    },
+    {
+        "rating_id": 281,
+        "user_id": 17,
+        "movie_id": 3175,
+        "rating": 7,
+        "review_text": "Must-see",
+        "created_at": "2025-04-09"
+    },
+    {
+        "rating_id": 282,
+        "user_id": 15,
+        "movie_id": 7974,
+        "rating": 2,
+        "review_text": "Boring",
+        "created_at": "2025-07-22"
+    },
+    {
+        "rating_id": 283,
+        "user_id": 8,
+        "movie_id": 6091,
+        "rating": 6,
+        "review_text": "Great movie!",
+        "created_at": "2025-02-01"
+    },
+    {
+        "rating_id": 284,
+        "user_id": 10,
+        "movie_id": 8996,
+        "rating": 3,
+        "review_text": "Great movie!",
+        "created_at": "2025-12-10"
+    },
+    {
+        "rating_id": 285,
+        "user_id": 25,
+        "movie_id": 47,
+        "rating": 8,
+        "review_text": "Not for me",
+        "created_at": "2025-04-17"
+    },
+    {
+        "rating_id": 286,
+        "user_id": 18,
+        "movie_id": 4615,
+        "rating": 2,
+        "review_text": "Overrated",
+        "created_at": "2025-05-21"
+    },
+    {
+        "rating_id": 287,
+        "user_id": 25,
+        "movie_id": 2765,
+        "rating": 4,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-03-03"
+    },
+    {
+        "rating_id": 288,
+        "user_id": 24,
+        "movie_id": 6274,
+        "rating": 9,
+        "review_text": "Overrated",
+        "created_at": "2025-03-22"
+    },
+    {
+        "rating_id": 289,
+        "user_id": 5,
+        "movie_id": 5664,
+        "rating": 2,
+        "review_text": "Boring",
+        "created_at": "2025-08-08"
+    },
+    {
+        "rating_id": 290,
+        "user_id": 1,
+        "movie_id": 7221,
+        "rating": 10,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-07-07"
+    },
+    {
+        "rating_id": 291,
+        "user_id": 30,
+        "movie_id": 6855,
+        "rating": 9,
+        "review_text": "Great movie!",
+        "created_at": "2025-09-10"
+    },
+    {
+        "rating_id": 292,
+        "user_id": 23,
+        "movie_id": 9070,
+        "rating": 1,
+        "review_text": "Great movie!",
+        "created_at": "2025-12-25"
+    },
+    {
+        "rating_id": 293,
+        "user_id": 8,
+        "movie_id": 8254,
+        "rating": 8,
+        "review_text": "Must-see",
+        "created_at": "2025-02-08"
+    },
+    {
+        "rating_id": 294,
+        "user_id": 25,
+        "movie_id": 985,
+        "rating": 1,
+        "review_text": "Must-see",
+        "created_at": "2025-01-28"
+    },
+    {
+        "rating_id": 295,
+        "user_id": 25,
+        "movie_id": 160,
+        "rating": 8,
+        "review_text": "Worth watching",
+        "created_at": "2025-06-01"
+    },
+    {
+        "rating_id": 296,
+        "user_id": 21,
+        "movie_id": 4673,
+        "rating": 8,
+        "review_text": "Fantastic acting",
+        "created_at": "2025-05-17"
+    },
+    {
+        "rating_id": 297,
+        "user_id": 10,
+        "movie_id": 4942,
+        "rating": 10,
+        "review_text": "Great movie!",
+        "created_at": "2025-01-25"
+    },
+    {
+        "rating_id": 298,
+        "user_id": 8,
+        "movie_id": 6758,
+        "rating": 9,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-06-24"
+    },
+    {
+        "rating_id": 299,
+        "user_id": 12,
+        "movie_id": 7533,
+        "rating": 3,
+        "review_text": "Overrated",
+        "created_at": "2025-09-08"
+    },
+    {
+        "rating_id": 300,
+        "user_id": 23,
+        "movie_id": 2093,
+        "rating": 10,
+        "review_text": "Fantastic acting",
+        "created_at": "2025-06-05"
+    },
+    {
+        "rating_id": 301,
+        "user_id": 30,
+        "movie_id": 6302,
+        "rating": 5,
+        "review_text": "Great movie!",
+        "created_at": "2025-10-26"
+    },
+    {
+        "rating_id": 302,
+        "user_id": 30,
+        "movie_id": 3212,
+        "rating": 2,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-01-06"
+    },
+    {
+        "rating_id": 303,
+        "user_id": 19,
+        "movie_id": 6964,
+        "rating": 9,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-12-22"
+    },
+    {
+        "rating_id": 304,
+        "user_id": 18,
+        "movie_id": 4658,
+        "rating": 6,
+        "review_text": "Fantastic acting",
+        "created_at": "2025-03-13"
+    },
+    {
+        "rating_id": 305,
+        "user_id": 16,
+        "movie_id": 2657,
+        "rating": 3,
+        "review_text": "Could be better",
+        "created_at": "2025-12-08"
+    },
+    {
+        "rating_id": 306,
+        "user_id": 7,
+        "movie_id": 6597,
+        "rating": 5,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-07-28"
+    },
+    {
+        "rating_id": 307,
+        "user_id": 30,
+        "movie_id": 9174,
+        "rating": 3,
+        "review_text": "Not for me",
+        "created_at": "2025-08-05"
+    },
+    {
+        "rating_id": 308,
+        "user_id": 30,
+        "movie_id": 4685,
+        "rating": 6,
+        "review_text": "Loved the plot",
+        "created_at": "2025-03-19"
+    },
+    {
+        "rating_id": 309,
+        "user_id": 14,
+        "movie_id": 4006,
+        "rating": 3,
+        "review_text": "Must-see",
+        "created_at": "2025-04-16"
+    },
+    {
+        "rating_id": 310,
+        "user_id": 26,
+        "movie_id": 3462,
+        "rating": 4,
+        "review_text": "Boring",
+        "created_at": "2025-10-18"
+    },
+    {
+        "rating_id": 311,
+        "user_id": 28,
+        "movie_id": 5788,
+        "rating": 9,
+        "review_text": "Must-see",
+        "created_at": "2025-03-21"
+    },
+    {
+        "rating_id": 312,
+        "user_id": 3,
+        "movie_id": 8175,
+        "rating": 2,
+        "review_text": "Best film of the year",
+        "created_at": "2025-05-30"
+    },
+    {
+        "rating_id": 313,
+        "user_id": 29,
+        "movie_id": 9071,
+        "rating": 2,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-04-03"
+    },
+    {
+        "rating_id": 314,
+        "user_id": 24,
+        "movie_id": 7213,
+        "rating": 8,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-03-19"
+    },
+    {
+        "rating_id": 315,
+        "user_id": 10,
+        "movie_id": 1334,
+        "rating": 5,
+        "review_text": "Must-see",
+        "created_at": "2025-07-08"
+    },
+    {
+        "rating_id": 316,
+        "user_id": 24,
+        "movie_id": 9960,
+        "rating": 6,
+        "review_text": "Worth watching",
+        "created_at": "2025-11-13"
+    },
+    {
+        "rating_id": 317,
+        "user_id": 9,
+        "movie_id": 52,
+        "rating": 3,
+        "review_text": "Boring",
+        "created_at": "2025-08-03"
+    },
+    {
+        "rating_id": 318,
+        "user_id": 20,
+        "movie_id": 4149,
+        "rating": 10,
+        "review_text": "Could be better",
+        "created_at": "2025-06-14"
+    },
+    {
+        "rating_id": 319,
+        "user_id": 3,
+        "movie_id": 9278,
+        "rating": 8,
+        "review_text": "Not for me",
+        "created_at": "2025-01-03"
+    },
+    {
+        "rating_id": 320,
+        "user_id": 29,
+        "movie_id": 3316,
+        "rating": 2,
+        "review_text": "Loved the plot",
+        "created_at": "2025-12-05"
+    },
+    {
+        "rating_id": 321,
+        "user_id": 12,
+        "movie_id": 2788,
+        "rating": 1,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-04-30"
+    },
+    {
+        "rating_id": 322,
+        "user_id": 28,
+        "movie_id": 1427,
+        "rating": 5,
+        "review_text": "Best film of the year",
+        "created_at": "2025-08-24"
+    },
+    {
+        "rating_id": 323,
+        "user_id": 15,
+        "movie_id": 7589,
+        "rating": 2,
+        "review_text": "Boring",
+        "created_at": "2025-08-07"
+    },
+    {
+        "rating_id": 324,
+        "user_id": 22,
+        "movie_id": 1635,
+        "rating": 7,
+        "review_text": "Must-see",
+        "created_at": "2025-06-25"
+    },
+    {
+        "rating_id": 325,
+        "user_id": 8,
+        "movie_id": 251,
+        "rating": 10,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-01-14"
+    },
+    {
+        "rating_id": 326,
+        "user_id": 21,
+        "movie_id": 3943,
+        "rating": 3,
+        "review_text": "Could be better",
+        "created_at": "2025-06-17"
+    },
+    {
+        "rating_id": 327,
+        "user_id": 13,
+        "movie_id": 9010,
+        "rating": 1,
+        "review_text": "Overrated",
+        "created_at": "2025-11-10"
+    },
+    {
+        "rating_id": 328,
+        "user_id": 17,
+        "movie_id": 4231,
+        "rating": 8,
+        "review_text": "Could be better",
+        "created_at": "2025-04-16"
+    },
+    {
+        "rating_id": 329,
+        "user_id": 26,
+        "movie_id": 1735,
+        "rating": 10,
+        "review_text": "Must-see",
+        "created_at": "2025-10-11"
+    },
+    {
+        "rating_id": 330,
+        "user_id": 30,
+        "movie_id": 2676,
+        "rating": 8,
+        "review_text": "Worth watching",
+        "created_at": "2025-01-15"
+    },
+    {
+        "rating_id": 331,
+        "user_id": 11,
+        "movie_id": 8681,
+        "rating": 5,
+        "review_text": "Overrated",
+        "created_at": "2025-04-13"
+    },
+    {
+        "rating_id": 332,
+        "user_id": 1,
+        "movie_id": 6563,
+        "rating": 9,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-12-10"
+    },
+    {
+        "rating_id": 333,
+        "user_id": 15,
+        "movie_id": 5277,
+        "rating": 10,
+        "review_text": "Best film of the year",
+        "created_at": "2025-10-08"
+    },
+    {
+        "rating_id": 334,
+        "user_id": 1,
+        "movie_id": 4520,
+        "rating": 1,
+        "review_text": "Must-see",
+        "created_at": "2025-08-13"
+    },
+    {
+        "rating_id": 335,
+        "user_id": 23,
+        "movie_id": 2988,
+        "rating": 2,
+        "review_text": "Must-see",
+        "created_at": "2025-09-02"
+    },
+    {
+        "rating_id": 336,
+        "user_id": 8,
+        "movie_id": 3429,
+        "rating": 2,
+        "review_text": "Not for me",
+        "created_at": "2025-04-11"
+    },
+    {
+        "rating_id": 337,
+        "user_id": 5,
+        "movie_id": 2654,
+        "rating": 7,
+        "review_text": "Best film of the year",
+        "created_at": "2025-01-24"
+    },
+    {
+        "rating_id": 338,
+        "user_id": 28,
+        "movie_id": 8937,
+        "rating": 3,
+        "review_text": "Could be better",
+        "created_at": "2025-05-19"
+    },
+    {
+        "rating_id": 339,
+        "user_id": 16,
+        "movie_id": 9686,
+        "rating": 4,
+        "review_text": "Best film of the year",
+        "created_at": "2025-04-19"
+    },
+    {
+        "rating_id": 340,
+        "user_id": 15,
+        "movie_id": 9141,
+        "rating": 8,
+        "review_text": "Could be better",
+        "created_at": "2025-05-02"
+    },
+    {
+        "rating_id": 341,
+        "user_id": 1,
+        "movie_id": 928,
+        "rating": 1,
+        "review_text": "Best film of the year",
+        "created_at": "2025-05-05"
+    },
+    {
+        "rating_id": 342,
+        "user_id": 9,
+        "movie_id": 7945,
+        "rating": 7,
+        "review_text": "Overrated",
+        "created_at": "2025-09-29"
+    },
+    {
+        "rating_id": 343,
+        "user_id": 4,
+        "movie_id": 6633,
+        "rating": 3,
+        "review_text": "Must-see",
+        "created_at": "2025-04-25"
+    },
+    {
+        "rating_id": 344,
+        "user_id": 12,
+        "movie_id": 3020,
+        "rating": 5,
+        "review_text": "Best film of the year",
+        "created_at": "2025-08-09"
+    },
+    {
+        "rating_id": 345,
+        "user_id": 25,
+        "movie_id": 2518,
+        "rating": 8,
+        "review_text": "Best film of the year",
+        "created_at": "2025-08-14"
+    },
+    {
+        "rating_id": 346,
+        "user_id": 5,
+        "movie_id": 1689,
+        "rating": 10,
+        "review_text": "Fantastic acting",
+        "created_at": "2025-07-22"
+    },
+    {
+        "rating_id": 347,
+        "user_id": 5,
+        "movie_id": 3655,
+        "rating": 10,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-05-04"
+    },
+    {
+        "rating_id": 348,
+        "user_id": 11,
+        "movie_id": 8893,
+        "rating": 2,
+        "review_text": "Must-see",
+        "created_at": "2025-03-17"
+    },
+    {
+        "rating_id": 349,
+        "user_id": 15,
+        "movie_id": 7586,
+        "rating": 7,
+        "review_text": "Boring",
+        "created_at": "2025-03-30"
+    },
+    {
+        "rating_id": 350,
+        "user_id": 21,
+        "movie_id": 3832,
+        "rating": 1,
+        "review_text": "Must-see",
+        "created_at": "2025-12-05"
+    },
+    {
+        "rating_id": 351,
+        "user_id": 19,
+        "movie_id": 8094,
+        "rating": 3,
+        "review_text": "Must-see",
+        "created_at": "2025-03-05"
+    },
+    {
+        "rating_id": 352,
+        "user_id": 14,
+        "movie_id": 4227,
+        "rating": 5,
+        "review_text": "Could be better",
+        "created_at": "2025-01-11"
+    },
+    {
+        "rating_id": 353,
+        "user_id": 6,
+        "movie_id": 7329,
+        "rating": 9,
+        "review_text": "Not for me",
+        "created_at": "2025-09-05"
+    },
+    {
+        "rating_id": 354,
+        "user_id": 9,
+        "movie_id": 5002,
+        "rating": 8,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-12-01"
+    },
+    {
+        "rating_id": 355,
+        "user_id": 27,
+        "movie_id": 9825,
+        "rating": 10,
+        "review_text": "Not for me",
+        "created_at": "2025-10-14"
+    },
+    {
+        "rating_id": 356,
+        "user_id": 21,
+        "movie_id": 2295,
+        "rating": 2,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-12-14"
+    },
+    {
+        "rating_id": 357,
+        "user_id": 18,
+        "movie_id": 98,
+        "rating": 5,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-12-09"
+    },
+    {
+        "rating_id": 358,
+        "user_id": 10,
+        "movie_id": 2711,
+        "rating": 7,
+        "review_text": "Boring",
+        "created_at": "2025-01-28"
+    },
+    {
+        "rating_id": 359,
+        "user_id": 5,
+        "movie_id": 6584,
+        "rating": 5,
+        "review_text": "Not for me",
+        "created_at": "2025-12-06"
+    },
+    {
+        "rating_id": 360,
+        "user_id": 24,
+        "movie_id": 8826,
+        "rating": 3,
+        "review_text": "Worth watching",
+        "created_at": "2025-11-02"
+    },
+    {
+        "rating_id": 361,
+        "user_id": 11,
+        "movie_id": 4673,
+        "rating": 5,
+        "review_text": "Great movie!",
+        "created_at": "2025-03-14"
+    },
+    {
+        "rating_id": 362,
+        "user_id": 13,
+        "movie_id": 6277,
+        "rating": 5,
+        "review_text": "Overrated",
+        "created_at": "2025-01-22"
+    },
+    {
+        "rating_id": 363,
+        "user_id": 22,
+        "movie_id": 4368,
+        "rating": 6,
+        "review_text": "Not for me",
+        "created_at": "2025-02-08"
+    },
+    {
+        "rating_id": 364,
+        "user_id": 6,
+        "movie_id": 5717,
+        "rating": 6,
+        "review_text": "Could be better",
+        "created_at": "2025-04-04"
+    },
+    {
+        "rating_id": 365,
+        "user_id": 24,
+        "movie_id": 9380,
+        "rating": 4,
+        "review_text": "Fantastic acting",
+        "created_at": "2025-12-28"
+    },
+    {
+        "rating_id": 366,
+        "user_id": 21,
+        "movie_id": 8011,
+        "rating": 4,
+        "review_text": "Must-see",
+        "created_at": "2025-12-22"
+    },
+    {
+        "rating_id": 367,
+        "user_id": 11,
+        "movie_id": 6027,
+        "rating": 10,
+        "review_text": "Best film of the year",
+        "created_at": "2025-10-30"
+    },
+    {
+        "rating_id": 368,
+        "user_id": 24,
+        "movie_id": 3653,
+        "rating": 9,
+        "review_text": "Could be better",
+        "created_at": "2025-02-01"
+    },
+    {
+        "rating_id": 369,
+        "user_id": 25,
+        "movie_id": 1930,
+        "rating": 10,
+        "review_text": "Great movie!",
+        "created_at": "2025-08-30"
+    },
+    {
+        "rating_id": 370,
+        "user_id": 23,
+        "movie_id": 1933,
+        "rating": 5,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-01-25"
+    },
+    {
+        "rating_id": 371,
+        "user_id": 18,
+        "movie_id": 8660,
+        "rating": 8,
+        "review_text": "Worth watching",
+        "created_at": "2025-02-16"
+    },
+    {
+        "rating_id": 372,
+        "user_id": 25,
+        "movie_id": 7643,
+        "rating": 3,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-01-22"
+    },
+    {
+        "rating_id": 373,
+        "user_id": 8,
+        "movie_id": 7876,
+        "rating": 1,
+        "review_text": "Could be better",
+        "created_at": "2025-05-23"
+    },
+    {
+        "rating_id": 374,
+        "user_id": 3,
+        "movie_id": 3354,
+        "rating": 4,
+        "review_text": "Boring",
+        "created_at": "2025-02-07"
+    },
+    {
+        "rating_id": 375,
+        "user_id": 19,
+        "movie_id": 5049,
+        "rating": 7,
+        "review_text": "Boring",
+        "created_at": "2025-12-26"
+    },
+    {
+        "rating_id": 376,
+        "user_id": 20,
+        "movie_id": 9802,
+        "rating": 8,
+        "review_text": "Loved the plot",
+        "created_at": "2025-12-07"
+    },
+    {
+        "rating_id": 377,
+        "user_id": 12,
+        "movie_id": 8700,
+        "rating": 3,
+        "review_text": "Boring",
+        "created_at": "2025-05-21"
+    },
+    {
+        "rating_id": 378,
+        "user_id": 19,
+        "movie_id": 3322,
+        "rating": 3,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-03-23"
+    },
+    {
+        "rating_id": 379,
+        "user_id": 3,
+        "movie_id": 1893,
+        "rating": 5,
+        "review_text": "Fantastic acting",
+        "created_at": "2025-12-10"
+    },
+    {
+        "rating_id": 380,
+        "user_id": 5,
+        "movie_id": 1644,
+        "rating": 9,
+        "review_text": "Could be better",
+        "created_at": "2025-04-10"
+    },
+    {
+        "rating_id": 381,
+        "user_id": 16,
+        "movie_id": 6558,
+        "rating": 7,
+        "review_text": "Loved the plot",
+        "created_at": "2025-05-26"
+    },
+    {
+        "rating_id": 382,
+        "user_id": 23,
+        "movie_id": 7630,
+        "rating": 7,
+        "review_text": "Must-see",
+        "created_at": "2025-08-09"
+    },
+    {
+        "rating_id": 383,
+        "user_id": 2,
+        "movie_id": 8208,
+        "rating": 2,
+        "review_text": "Fantastic acting",
+        "created_at": "2025-09-29"
+    },
+    {
+        "rating_id": 384,
+        "user_id": 21,
+        "movie_id": 8913,
+        "rating": 2,
+        "review_text": "Overrated",
+        "created_at": "2025-12-30"
+    },
+    {
+        "rating_id": 385,
+        "user_id": 23,
+        "movie_id": 6825,
+        "rating": 8,
+        "review_text": "Great movie!",
+        "created_at": "2025-04-19"
+    },
+    {
+        "rating_id": 386,
+        "user_id": 5,
+        "movie_id": 325,
+        "rating": 7,
+        "review_text": "Could be better",
+        "created_at": "2025-12-30"
+    },
+    {
+        "rating_id": 387,
+        "user_id": 27,
+        "movie_id": 39,
+        "rating": 9,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-08-02"
+    },
+    {
+        "rating_id": 388,
+        "user_id": 4,
+        "movie_id": 9188,
+        "rating": 9,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-01-22"
+    },
+    {
+        "rating_id": 389,
+        "user_id": 19,
+        "movie_id": 796,
+        "rating": 7,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-09-29"
+    },
+    {
+        "rating_id": 390,
+        "user_id": 23,
+        "movie_id": 2572,
+        "rating": 4,
+        "review_text": "Disappointing ending",
+        "created_at": "2025-01-02"
+    },
+    {
+        "rating_id": 391,
+        "user_id": 10,
+        "movie_id": 8338,
+        "rating": 5,
+        "review_text": "Must-see",
+        "created_at": "2025-12-06"
+    },
+    {
+        "rating_id": 392,
+        "user_id": 24,
+        "movie_id": 4636,
+        "rating": 4,
+        "review_text": "Loved the plot",
+        "created_at": "2025-10-15"
+    },
+    {
+        "rating_id": 393,
+        "user_id": 9,
+        "movie_id": 6204,
+        "rating": 5,
+        "review_text": "Overrated",
+        "created_at": "2025-10-23"
+    },
+    {
+        "rating_id": 394,
+        "user_id": 4,
+        "movie_id": 2161,
+        "rating": 3,
+        "review_text": "Amazing visuals",
+        "created_at": "2025-08-15"
+    },
+    {
+        "rating_id": 395,
+        "user_id": 3,
+        "movie_id": 291,
+        "rating": 5,
+        "review_text": "Loved the plot",
+        "created_at": "2025-01-07"
+    },
+    {
+        "rating_id": 396,
+        "user_id": 16,
+        "movie_id": 6728,
+        "rating": 8,
+        "review_text": "Not for me",
+        "created_at": "2025-02-18"
+    },
+    {
+        "rating_id": 397,
+        "user_id": 5,
+        "movie_id": 8971,
+        "rating": 7,
+        "review_text": "Could be better",
+        "created_at": "2025-08-16"
+    },
+    {
+        "rating_id": 398,
+        "user_id": 16,
+        "movie_id": 4761,
+        "rating": 7,
+        "review_text": "Overrated",
+        "created_at": "2025-01-19"
+    },
+    {
+        "rating_id": 399,
+        "user_id": 27,
+        "movie_id": 9429,
+        "rating": 3,
+        "review_text": "Great movie!",
+        "created_at": "2025-10-17"
+    },
+    {
+        "rating_id": 400,
+        "user_id": 28,
+        "movie_id": 8966,
+        "rating": 3,
+        "review_text": "Could be better",
+        "created_at": "2025-10-06"
+    }
+]

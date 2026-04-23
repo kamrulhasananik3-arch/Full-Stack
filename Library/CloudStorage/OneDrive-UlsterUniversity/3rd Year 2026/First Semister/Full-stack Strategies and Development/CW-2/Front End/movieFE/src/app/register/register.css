@@ -1,0 +1,61 @@
+.nf-auth-page {
+  min-height: calc(100vh - 68px);
+  display: flex;
+  align-items: center;
+  background:
+    radial-gradient(ellipse 100% 60% at 50% 0%, rgba(229,9,20,0.04) 0%, transparent 60%),
+    #000;
+}
+
+.nf-auth-card {
+  background: rgba(0,0,0,0.75);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 8px;
+  padding: 48px 44px 40px;
+  width: 100%;
+  backdrop-filter: blur(10px);
+}
+
+.nf-auth-logo {
+  font-size: 1.8rem;
+  font-weight: 900;
+  color: #e50914;
+  letter-spacing: -0.04em;
+  display: block;
+  margin-bottom: 28px;
+}
+
+.nf-auth-title {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: -0.02em;
+  margin-bottom: 4px;
+}
+
+.nf-auth-sub {
+  color: rgba(255,255,255,0.4);
+  font-size: 0.9rem;
+  margin-bottom: 28px;
+}
+
+.nf-divider {
+  height: 1px;
+  background: rgba(255,255,255,0.08);
+  margin: 24px 0;
+}
+
+.nf-auth-footer {
+  text-align: center;
+  color: rgba(255,255,255,0.4);
+  font-size: 0.85rem;
+}
+
+.nf-auth-footer a {
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.15s;
+}
+
+.nf-auth-footer a:hover { color: #e50914; }

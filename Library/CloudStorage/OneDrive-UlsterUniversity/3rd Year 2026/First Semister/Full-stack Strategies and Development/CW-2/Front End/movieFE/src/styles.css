@@ -1,0 +1,362 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+:root {
+  --red: #e50914;
+  --red-hover: #f40612;
+  --red-dim: rgba(229,9,20,0.15);
+  --prime-blue: #00a8e1;
+  --prime-blue-hover: #0090c4;
+  --black: #000000;
+  --dark: #141414;
+  --card: #1a1a1a;
+  --card2: #222222;
+  --border: rgba(255,255,255,0.08);
+  --text: #ffffff;
+  --text-muted: rgba(255,255,255,0.5);
+  --text-dim: rgba(255,255,255,0.25);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  padding-top: 68px;
+  background: var(--black);
+  color: var(--text);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: var(--black); }
+::-webkit-scrollbar-thumb { background: #333; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--red); }
+
+/* ── Typography ── */
+.display-title {
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+}
+
+/* ── Buttons ── */
+.btn-netflix {
+  background: var(--red);
+  color: #fff;
+  font-weight: 700;
+  border: none;
+  border-radius: 4px;
+  padding: 12px 28px;
+  font-size: 1rem;
+  transition: background 0.15s, transform 0.1s, box-shadow 0.2s;
+  letter-spacing: 0.01em;
+}
+.btn-netflix:hover {
+  background: var(--red-hover);
+  color: #fff;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 24px rgba(229,9,20,0.45);
+}
+.btn-netflix:active { transform: scale(0.98); }
+
+.btn-netflix-outline {
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+  font-weight: 600;
+  border: 1px solid rgba(255,255,255,0.25);
+  border-radius: 4px;
+  padding: 11px 28px;
+  backdrop-filter: blur(4px);
+  transition: background 0.15s, border-color 0.15s;
+}
+.btn-netflix-outline:hover {
+  background: rgba(255,255,255,0.18);
+  color: #fff;
+  border-color: rgba(255,255,255,0.5);
+}
+
+/* ── Cards ── */
+.nf-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  overflow: hidden;
+  transition: transform 0.25s cubic-bezier(.4,0,.2,1),
+              box-shadow 0.25s ease,
+              border-color 0.2s;
+}
+.nf-card:hover {
+  transform: scale(1.04) translateY(-4px);
+  box-shadow: 0 24px 60px rgba(0,0,0,0.8), 0 0 0 1px var(--red);
+  border-color: var(--red);
+}
+
+/* ── Movie grid card ── */
+.movie-grid-card {
+  position: relative;
+  background: var(--card);
+  border-radius: 6px;
+  overflow: hidden;
+  cursor: pointer;
+  aspect-ratio: 2/3;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  border: 1px solid var(--border);
+  transition: transform 0.25s cubic-bezier(.4,0,.2,1),
+              box-shadow 0.25s ease,
+              border-color 0.2s;
+}
+.movie-grid-card:hover {
+  transform: scale(1.05) translateY(-6px);
+  box-shadow: 0 30px 70px rgba(0,0,0,0.9), 0 0 0 2px var(--red);
+  border-color: var(--red);
+}
+.movie-grid-card:hover .card-reveal {
+  opacity: 1;
+  transform: translateY(0);
+}
+.movie-grid-card .card-bg {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(160deg, #1a1a2e, #16213e, #0f3460, #533483);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3.5rem;
+}
+.movie-grid-card .card-gradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.4) 50%, transparent 100%);
+}
+.movie-grid-card .card-content {
+  position: relative;
+  z-index: 2;
+  padding: 16px 14px 14px;
+}
+.movie-grid-card .card-title {
+  font-weight: 700;
+  font-size: 0.9rem;
+  line-height: 1.3;
+  margin-bottom: 6px;
+  color: #fff;
+}
+.movie-grid-card .card-meta {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.movie-grid-card .card-reveal {
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity 0.2s, transform 0.2s;
+  margin-top: 8px;
+}
+.movie-grid-card .card-rating {
+  color: #f5c518;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+/* ── Forms ── */
+.nf-input {
+  background: #333 !important;
+  border: 1px solid rgba(255,255,255,0.1) !important;
+  color: #fff !important;
+  border-radius: 4px;
+  padding: 14px 16px;
+  font-size: 0.95rem;
+  transition: border-color 0.2s, background 0.2s;
+  width: 100%;
+}
+.nf-input:focus {
+  background: #3d3d3d !important;
+  border-color: rgba(255,255,255,0.5) !important;
+  box-shadow: none !important;
+  color: #fff !important;
+  outline: none;
+}
+.nf-input::placeholder { color: #888 !important; }
+
+.nf-label {
+  color: var(--text-muted);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  margin-bottom: 6px;
+  display: block;
+}
+
+/* ── Alerts ── */
+.alert-nf-error {
+  background: rgba(229,9,20,0.12);
+  border: 1px solid rgba(229,9,20,0.3);
+  color: #ff6b6b;
+  border-radius: 4px;
+  padding: 12px 16px;
+  font-size: 0.88rem;
+}
+.alert-nf-success {
+  background: rgba(70,211,105,0.12);
+  border: 1px solid rgba(70,211,105,0.3);
+  color: #46d369;
+  border-radius: 4px;
+  padding: 12px 16px;
+  font-size: 0.88rem;
+}
+
+/* ── Badges ── */
+.genre-pill {
+  display: inline-block;
+  background: rgba(255,255,255,0.08);
+  color: rgba(255,255,255,0.75);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 20px;
+  padding: 4px 12px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+/* ── Spinner ── */
+.nf-spinner {
+  width: 48px; height: 48px;
+  border: 3px solid rgba(255,255,255,0.1);
+  border-top-color: var(--red);
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* ── Section headers ── */
+.nf-section-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.nf-section-title::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+/* ── Stat cards ── */
+.nf-stat {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 28px 20px;
+  text-align: center;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.nf-stat:hover {
+  border-color: var(--red);
+  box-shadow: 0 0 30px rgba(229,9,20,0.15);
+}
+.nf-stat-number {
+  font-size: 2.8rem;
+  font-weight: 900;
+  color: var(--red);
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+.nf-stat-label {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-top: 8px;
+}
+
+/* ── Review cards ── */
+.review-nf {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 16px;
+  transition: border-color 0.2s;
+}
+.review-nf:hover { border-color: rgba(255,255,255,0.15); }
+.avatar-circle {
+  width: 42px; height: 42px;
+  border-radius: 50%;
+  background: var(--red);
+  color: #fff;
+  font-weight: 800;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* ── Progress bar ── */
+.nf-progress {
+  height: 4px;
+  background: rgba(255,255,255,0.08);
+  border-radius: 2px;
+  overflow: hidden;
+}
+.nf-progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, var(--red), #ff4d4d);
+  border-radius: 2px;
+  transition: width 1s ease;
+}
+
+/* ── Pagination ── */
+.nf-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 48px;
+}
+.nf-page-btn {
+  min-width: 40px; height: 40px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 0.88rem;
+  transition: all 0.15s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0 12px;
+}
+.nf-page-btn:hover:not(:disabled) {
+  background: var(--red);
+  border-color: var(--red);
+  color: #fff;
+}
+.nf-page-btn:disabled { opacity: 0.3; cursor: not-allowed; }
+.nf-page-info {
+  color: var(--text-muted);
+  font-size: 0.88rem;
+  padding: 0 16px;
+}
+
+/* ── Page fade-in ── */
+@keyframes pageFadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.page-fade {
+  animation: pageFadeIn 0.35s ease both;
+}

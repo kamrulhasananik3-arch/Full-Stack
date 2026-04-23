@@ -1,0 +1,216 @@
+.detail-watchlist-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.2);
+  color: rgba(255,255,255,0.75);
+  border-radius: 5px;
+  padding: 9px 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s, color 0.2s;
+  font-family: inherit;
+}
+
+.detail-watchlist-btn:hover,
+.detail-watchlist-btn.active {
+  background: rgba(229,9,20,0.15);
+  border-color: #e50914;
+  color: #e50914;
+}
+
+/* ─── Backdrop Banner ─── */
+
+.detail-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 420px;
+  background-size: cover;
+  background-position: center 20%;
+  background-color: #0d0d1a;
+  z-index: -1;
+}
+
+.detail-backdrop-gradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.35) 0%, #000 100%);
+}
+
+/* ─── Main Detail Area ─── */
+
+.detail-main {
+  padding-top: 280px;
+  padding-bottom: 80px;
+}
+
+/* ─── Hero Row: Poster + Info ─── */
+
+.detail-hero-row {
+  display: flex;
+  gap: 3rem;
+  align-items: flex-start;
+  margin-bottom: 56px;
+}
+
+/* ─── Poster ─── */
+
+.detail-poster-col {
+  flex-shrink: 0;
+}
+
+.detail-poster {
+  width: 260px;
+  border-radius: 10px;
+  box-shadow: 0 24px 64px rgba(0,0,0,0.8), 0 0 0 1px rgba(255,255,255,0.06);
+  display: block;
+}
+
+@media (max-width: 640px) {
+  .detail-hero-row {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  .detail-poster { width: 160px; }
+  .detail-main { padding-top: 180px; }
+}
+
+/* ─── Info Column ─── */
+
+.detail-info-col {
+  flex: 1;
+  min-width: 0;
+  padding-top: 8px;
+}
+
+.detail-title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 900;
+  color: #fff;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+  margin-bottom: 20px;
+  text-shadow: 0 2px 20px rgba(0,0,0,0.6);
+}
+
+.detail-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.badge-rating {
+  background: rgba(245,197,24,0.12);
+  border: 1px solid rgba(245,197,24,0.3);
+  color: #f5c518;
+  font-weight: 700;
+  font-size: 0.88rem;
+  border-radius: 6px;
+  padding: 7px 14px;
+}
+
+.badge-meta {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+  color: rgba(255,255,255,0.8);
+  font-size: 0.84rem;
+  font-weight: 500;
+  border-radius: 6px;
+  padding: 7px 14px;
+}
+
+.detail-genres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 28px;
+}
+
+/* ─── Lower Section: Reviews + Forms ─── */
+
+.detail-lower {
+  border-top: 1px solid rgba(255,255,255,0.06);
+  padding-top: 48px;
+}
+
+/* ─── Form Cards ─── */
+
+.nf-form-card {
+  background: #141414;
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.nf-form-card-header {
+  padding: 18px 24px;
+  background: rgba(0,168,225,0.06);
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  font-weight: 700;
+  font-size: 0.92rem;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nf-form-card-body { padding: 24px; }
+
+.edit-btn {
+  background: none;
+  border: 1px solid rgba(0,168,225,0.35);
+  color: rgba(0,168,225,0.8);
+  border-radius: 4px;
+  padding: 3px 10px;
+  font-size: 0.75rem;
+  cursor: pointer;
+  transition: all 0.15s;
+  font-family: inherit;
+}
+
+.edit-btn:hover {
+  background: rgba(0,168,225,0.1);
+  border-color: #00a8e1;
+  color: #00a8e1;
+}
+
+.edit-form {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 6px;
+  padding: 14px;
+}
+
+.delete-btn {
+  background: none;
+  border: 1px solid rgba(229,9,20,0.3);
+  color: rgba(229,9,20,0.7);
+  border-radius: 4px;
+  padding: 3px 10px;
+  font-size: 0.75rem;
+  cursor: pointer;
+  transition: all 0.15s;
+  font-family: inherit;
+}
+
+.delete-btn:hover {
+  background: rgba(229,9,20,0.1);
+  border-color: #e50914;
+  color: #e50914;
+}
+
+.star-display { color: #f5c518; font-size: 0.85rem; }
+
+.login-prompt {
+  background: #141414;
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 10px;
+  padding: 32px;
+  text-align: center;
+}

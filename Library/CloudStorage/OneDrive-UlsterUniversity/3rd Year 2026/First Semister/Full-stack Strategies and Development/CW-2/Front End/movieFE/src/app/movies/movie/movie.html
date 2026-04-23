@@ -1,0 +1,166 @@
+@if (!movie) {
+  <div class="text-center" style="padding:140px 0">
+    <div class="nf-spinner mx-auto"></div>
+  </div>
+}
+
+@if (movie) {
+  <!-- Backdrop banner -->
+  <div class="detail-backdrop"
+       [style.backgroundImage]="backdrop ? 'url(' + backdrop + ')' : 'none'">
+    <div class="detail-backdrop-gradient"></div>
+  </div>
+
+  <!-- Main detail area -->
+  <div class="container detail-main page-fade">
+    <div class="detail-hero-row">
+
+      <!-- Left: Poster -->
+      <div class="detail-poster-col">
+        <img class="detail-poster"
+             [src]="poster || 'https://via.placeholder.com/300x450/111/444?text=No+Poster'"
+             [alt]="movie.title">
+      </div>
+
+      <!-- Right: Info -->
+      <div class="detail-info-col">
+        <h1 class="detail-title">{{ movie.title }}</h1>
+
+        <div class="detail-badges">
+          <span class="badge-rating">⭐ {{ movie.vote_average }}</span>
+          <span class="badge-meta">📅 {{ movie.release_date }}</span>
+          <span class="badge-meta">🌍 {{ movie.original_language | uppercase }}</span>
+          <span class="badge-meta">📈 {{ movie.popularity }}</span>
+        </div>
+
+        @if (movie.genres?.length) {
+          <div class="detail-genres">
+            @for (genre of movie.genres; track genre) {
+              <span class="genre-pill">{{ genre }}</span>
+            }
+          </div>
+        }
+
+        <button class="detail-watchlist-btn mt-3"
+                [class.active]="isInWatchlist()"
+                (click)="toggleWatchlist()">
+          {{ isInWatchlist() ? '♥ In Watchlist' : '♡ Add to Watchlist' }}
+        </button>
+      </div>
+    </div>
+
+    <!-- Reviews + Forms -->
+    <div class="detail-lower">
+      <div class="row g-4">
+        <div class="col-md-6">
+          <h3 class="nf-section-title">
+            Reviews
+            <span style="color:rgba(255,255,255,0.3);font-weight:400;font-size:0.88rem">({{ reviews.length }})</span>
+          </h3>
+
+          @for (review of reviews; track $index) {
+            <div class="review-nf">
+              <div class="d-flex gap-3">
+                <div class="avatar-circle">{{ review.username?.charAt(0)?.toUpperCase() }}</div>
+                <div class="flex-grow-1">
+                  <div class="d-flex justify-content-between align-items-start mb-1">
+                    <span style="font-weight:700;color:#fff;font-size:0.9rem">{{ review.username }}</span>
+                    @if (isOwner(review.username)) {
+                      <div class="d-flex gap-2">
+                        <button class="edit-btn" (click)="startEdit(review)">✏️ Edit</button>
+                        <button class="delete-btn" (click)="deleteReview(review._id?.$oid || review._id)">Delete</button>
+                      </div>
+                    }
+                  </div>
+
+                  @if (editingReviewId === (review._id?.$oid || review._id)) {
+                    <div class="edit-form mt-2">
+                      @if (edit_error) {
+                        <div class="alert-nf-error mb-2">{{ edit_error }}</div>
+                      }
+                      <textarea class="nf-input mb-2" rows="2" [(ngModel)]="editText" style="resize:vertical"></textarea>
+                      <div class="d-flex align-items-center gap-2 mb-2">
+                        <label class="nf-label mb-0">Stars:</label>
+                        <input type="number" class="nf-input" style="width:80px" [(ngModel)]="editStar" min="1" max="5">
+                      </div>
+                      <div class="d-flex gap-2">
+                        <button class="btn-netflix" style="padding:7px 18px;font-size:0.82rem" (click)="saveEdit()">Save</button>
+                        <button class="btn-netflix-outline" style="padding:6px 14px;font-size:0.82rem" (click)="cancelEdit()">Cancel</button>
+                      </div>
+                    </div>
+                  } @else {
+                    <div class="star-display mb-2">
+                      @for (s of getStars(review.star); track $index) { ⭐ }
+                    </div>
+                    <p style="color:rgba(255,255,255,0.65);font-size:0.88rem;margin:0;line-height:1.5">{{ review.review }}</p>
+                  }
+                </div>
+              </div>
+            </div>
+          }
+
+          @if (reviews.length === 0) {
+            <p style="color:rgba(255,255,255,0.25);font-size:0.9rem;padding:20px 0">No reviews yet — be the first.</p>
+          }
+        </div>
+
+        <div class="col-md-6">
+          <div class="nf-form-card">
+            <div class="nf-form-card-header">✍️ Write a Review</div>
+            <div class="nf-form-card-body">
+              @if (review_success) {
+                <div class="alert-nf-success mb-3">{{ review_success }}</div>
+              }
+              @if (review_error) {
+                <div class="alert-nf-error mb-3">{{ review_error }}</div>
+              }
+              <div class="mb-3">
+                <label class="nf-label">Username</label>
+                <input type="text" class="nf-input" [(ngModel)]="username" placeholder="Your username">
+              </div>
+              <div class="mb-3">
+                <label class="nf-label">Your Review</label>
+                <textarea class="nf-input" rows="3" [(ngModel)]="review_text" placeholder="What did you think?" style="resize:vertical"></textarea>
+              </div>
+              <div class="mb-4">
+                <label class="nf-label">Stars (1–5)</label>
+                <input type="number" class="nf-input" [(ngModel)]="star" min="1" max="5">
+              </div>
+              <button class="btn-netflix w-100" (click)="submitReview()">Submit Review</button>
+            </div>
+          </div>
+
+          @if (webService.isLoggedIn()) {
+            <div class="nf-form-card">
+              <div class="nf-form-card-header">🏆 Rate This Film</div>
+              <div class="nf-form-card-body">
+                @if (rating_success) {
+                  <div class="alert-nf-success mb-3">{{ rating_success }}</div>
+                }
+                @if (rating_error) {
+                  <div class="alert-nf-error mb-3">{{ rating_error }}</div>
+                }
+                <div class="mb-3">
+                  <label class="nf-label">Rating (1–10)</label>
+                  <input type="number" class="nf-input" [(ngModel)]="rating" min="1" max="10">
+                </div>
+                <div class="mb-4">
+                  <label class="nf-label">Comment (optional)</label>
+                  <textarea class="nf-input" rows="2" [(ngModel)]="rating_review" placeholder="Optional note…" style="resize:vertical"></textarea>
+                </div>
+                <button class="btn-netflix w-100" (click)="submitRating()">Submit Rating</button>
+              </div>
+            </div>
+          }
+
+          @if (!webService.isLoggedIn()) {
+            <div class="login-prompt">
+              <p style="color:rgba(255,255,255,0.45);margin-bottom:16px;font-size:0.9rem">Sign in to submit a rated review</p>
+              <a [routerLink]="['/login']" class="btn-netflix" style="text-decoration:none;display:inline-block">Sign In</a>
+            </div>
+          }
+        </div>
+      </div>
+    </div>
+  </div>
+}

@@ -1,0 +1,15 @@
+.watchlist-header {
+  padding: 40px 0 20px;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  margin-bottom: 32px;
+}
+
+.watchlist-title {
+  font-size: 2rem;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  color: #fff;
+  margin: 0 0 6px;
+}
+
+.watchlist-title span { color: #e50914; }

@@ -1,0 +1,96 @@
+.profile-page { padding-top: 40px; }
+
+.profile-hero {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 36px 40px;
+  background: #111;
+  border-radius: 12px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.profile-avatar-big {
+  width: 96px;
+  height: 96px;
+  background: var(--prime-blue);
+  border-radius: 50%;
+  color: #fff;
+  font-size: 2.8rem;
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.profile-name {
+  font-size: 1.9rem;
+  font-weight: 900;
+  color: #fff;
+  margin: 0 0 16px;
+  letter-spacing: -0.03em;
+}
+
+.profile-stats {
+  display: flex;
+  gap: 2.5rem;
+  flex-wrap: wrap;
+}
+
+.profile-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.stat-value {
+  font-size: 1.7rem;
+  font-weight: 900;
+  color: #fff;
+  line-height: 1;
+}
+
+.stat-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: rgba(255,255,255,0.3);
+}
+
+.profile-movie-group {
+  background: #111;
+  border-radius: 8px;
+  padding: 20px 24px;
+  margin-bottom: 14px;
+}
+
+.profile-movie-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--prime-blue);
+  text-decoration: none;
+  display: block;
+  margin-bottom: 14px;
+  transition: color 0.2s;
+}
+
+.profile-movie-title:hover { color: #fff; }
+
+.profile-review-card {
+  background: #1a1a1a;
+  border-radius: 6px;
+  padding: 14px 16px;
+  margin-bottom: 10px;
+}
+
+.profile-review-card:last-child { margin-bottom: 0; }
+
+.profile-review-text {
+  color: rgba(255,255,255,0.65);
+  font-size: 0.88rem;
+  line-height: 1.5;
+  margin: 0;
+}
