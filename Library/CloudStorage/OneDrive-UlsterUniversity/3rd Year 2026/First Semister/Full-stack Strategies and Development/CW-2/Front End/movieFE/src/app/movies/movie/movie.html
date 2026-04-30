@@ -1,28 +1,32 @@
-@if (!movie) {
+@if (loading) {
   <div class="text-center" style="padding:140px 0">
     <div class="nf-spinner mx-auto"></div>
+    <p style="margin-top:16px;color:rgba(255,255,255,0.35);font-size:0.9rem">Loading movie details…</p>
   </div>
 }
 
-@if (movie) {
-  <!-- Backdrop banner -->
+@if (movie_error) {
+  <div class="text-center" style="padding:140px 0 80px">
+    <p style="color:#ff8a8a;font-weight:700;margin-bottom:12px">{{ movie_error }}</p>
+    <a [routerLink]="['/movies']" class="btn-netflix-outline" style="text-decoration:none;display:inline-block">Back to Movies</a>
+  </div>
+}
+
+@if (movie && !loading && !movie_error) {
   <div class="detail-backdrop"
        [style.backgroundImage]="backdrop ? 'url(' + backdrop + ')' : 'none'">
     <div class="detail-backdrop-gradient"></div>
   </div>
 
-  <!-- Main detail area -->
   <div class="container detail-main page-fade">
     <div class="detail-hero-row">
 
-      <!-- Left: Poster -->
       <div class="detail-poster-col">
         <img class="detail-poster"
              [src]="poster || 'https://via.placeholder.com/300x450/111/444?text=No+Poster'"
              [alt]="movie.title">
       </div>
 
-      <!-- Right: Info -->
       <div class="detail-info-col">
         <h1 class="detail-title">{{ movie.title }}</h1>
 
@@ -49,7 +53,6 @@
       </div>
     </div>
 
-    <!-- Reviews + Forms -->
     <div class="detail-lower">
       <div class="row g-4">
         <div class="col-md-6">
@@ -105,59 +108,69 @@
         </div>
 
         <div class="col-md-6">
-          <div class="nf-form-card">
-            <div class="nf-form-card-header">✍️ Write a Review</div>
-            <div class="nf-form-card-body">
-              @if (review_success) {
-                <div class="alert-nf-success mb-3">{{ review_success }}</div>
-              }
-              @if (review_error) {
-                <div class="alert-nf-error mb-3">{{ review_error }}</div>
-              }
-              <div class="mb-3">
-                <label class="nf-label">Username</label>
-                <input type="text" class="nf-input" [(ngModel)]="username" placeholder="Your username">
-              </div>
-              <div class="mb-3">
-                <label class="nf-label">Your Review</label>
-                <textarea class="nf-input" rows="3" [(ngModel)]="review_text" placeholder="What did you think?" style="resize:vertical"></textarea>
-              </div>
-              <div class="mb-4">
-                <label class="nf-label">Stars (1–5)</label>
-                <input type="number" class="nf-input" [(ngModel)]="star" min="1" max="5">
-              </div>
-              <button class="btn-netflix w-100" (click)="submitReview()">Submit Review</button>
-            </div>
-          </div>
-
-          @if (webService.isLoggedIn()) {
-            <div class="nf-form-card">
-              <div class="nf-form-card-header">🏆 Rate This Film</div>
-              <div class="nf-form-card-body">
-                @if (rating_success) {
-                  <div class="alert-nf-success mb-3">{{ rating_success }}</div>
-                }
-                @if (rating_error) {
-                  <div class="alert-nf-error mb-3">{{ rating_error }}</div>
-                }
-                <div class="mb-3">
-                  <label class="nf-label">Rating (1–10)</label>
-                  <input type="number" class="nf-input" [(ngModel)]="rating" min="1" max="10">
-                </div>
-                <div class="mb-4">
-                  <label class="nf-label">Comment (optional)</label>
-                  <textarea class="nf-input" rows="2" [(ngModel)]="rating_review" placeholder="Optional note…" style="resize:vertical"></textarea>
-                </div>
-                <button class="btn-netflix w-100" (click)="submitRating()">Submit Rating</button>
-              </div>
+          @if (!movie_id) {
+            <div class="login-prompt">
+              <p style="color:rgba(255,255,255,0.45);margin-bottom:8px;font-size:0.9rem">
+                Reviews and ratings are not available for this movie — it is not yet in the database.
+              </p>
             </div>
           }
 
-          @if (!webService.isLoggedIn()) {
-            <div class="login-prompt">
-              <p style="color:rgba(255,255,255,0.45);margin-bottom:16px;font-size:0.9rem">Sign in to submit a rated review</p>
-              <a [routerLink]="['/login']" class="btn-netflix" style="text-decoration:none;display:inline-block">Sign In</a>
+          @if (movie_id) {
+            <div class="nf-form-card">
+              <div class="nf-form-card-header">✍️ Write a Review</div>
+              <div class="nf-form-card-body">
+                @if (review_success) {
+                  <div class="alert-nf-success mb-3">{{ review_success }}</div>
+                }
+                @if (review_error) {
+                  <div class="alert-nf-error mb-3">{{ review_error }}</div>
+                }
+                <div class="mb-3">
+                  <label class="nf-label">Username</label>
+                  <input type="text" class="nf-input" [(ngModel)]="username" placeholder="Your username">
+                </div>
+                <div class="mb-3">
+                  <label class="nf-label">Your Review</label>
+                  <textarea class="nf-input" rows="3" [(ngModel)]="review_text" placeholder="What did you think?" style="resize:vertical"></textarea>
+                </div>
+                <div class="mb-4">
+                  <label class="nf-label">Stars (1–5)</label>
+                  <input type="number" class="nf-input" [(ngModel)]="star" min="1" max="5">
+                </div>
+                <button class="btn-netflix w-100" (click)="submitReview()">Submit Review</button>
+              </div>
             </div>
+
+            @if (isAuthenticated) {
+              <div class="nf-form-card">
+                <div class="nf-form-card-header">🏆 Rate This Film</div>
+                <div class="nf-form-card-body">
+                  @if (rating_success) {
+                    <div class="alert-nf-success mb-3">{{ rating_success }}</div>
+                  }
+                  @if (rating_error) {
+                    <div class="alert-nf-error mb-3">{{ rating_error }}</div>
+                  }
+                  <div class="mb-3">
+                    <label class="nf-label">Rating (1–10)</label>
+                    <input type="number" class="nf-input" [(ngModel)]="rating" min="1" max="10">
+                  </div>
+                  <div class="mb-4">
+                    <label class="nf-label">Comment (optional)</label>
+                    <textarea class="nf-input" rows="2" [(ngModel)]="rating_review" placeholder="Optional note…" style="resize:vertical"></textarea>
+                  </div>
+                  <button class="btn-netflix w-100" (click)="submitRating()">Submit Rating</button>
+                </div>
+              </div>
+            }
+
+            @if (!isAuthenticated) {
+              <div class="login-prompt">
+                <p style="color:rgba(255,255,255,0.45);margin-bottom:16px;font-size:0.9rem">Sign in to submit a rated review</p>
+                <a [routerLink]="['/login']" class="btn-netflix" style="text-decoration:none;display:inline-block">Sign In to Rate</a>
+              </div>
+            }
           }
         </div>
       </div>

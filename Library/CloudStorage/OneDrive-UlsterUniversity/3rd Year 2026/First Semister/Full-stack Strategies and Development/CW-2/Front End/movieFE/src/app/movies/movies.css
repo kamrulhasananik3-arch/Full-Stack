@@ -1,6 +1,6 @@
 .movies-header {
   padding: 40px 0 28px;
-  border-bottom: 1px solid rgba(255,255,255,0.05);
+  border-bottom: 1px solid rgba(26,152,255,0.1);
   margin-bottom: 32px;
 }
 
@@ -12,15 +12,16 @@
   margin: 0;
 }
 
-.movies-title span { color: #e50914; }
+.movies-title span { color: #1a98ff; }
 
 .search-bar {
   display: flex;
   align-items: flex-end;
   gap: 12px;
-  background: #111;
+  background: #16213e;
+  border: 1px solid rgba(26,152,255,0.15);
   padding: 20px;
-  border-radius: 8px;
+  border-radius: 12px;
   margin-bottom: 32px;
   flex-wrap: wrap;
 }
@@ -35,22 +36,11 @@
 
 .search-input-title { flex: 2; min-width: 180px; }
 
-/* Fixed-height inputs inside search bar */
 .search-bar .nf-input {
   height: 44px !important;
   padding: 0 12px !important;
-  background: #1a1a1a !important;
-  border: 1px solid #333 !important;
-  border-radius: 4px;
-  font-size: 0.88rem;
 }
 
-.search-bar .nf-input:focus {
-  border-color: #e50914 !important;
-  box-shadow: none !important;
-}
-
-/* Buttons same height, flush to bottom */
 .search-bar .btn-netflix,
 .search-bar .btn-netflix-outline {
   height: 44px;
@@ -65,15 +55,15 @@
   top: calc(100% + 4px);
   left: 0;
   right: 0;
-  background: #1e1e1e;
-  border: 1px solid rgba(255,255,255,0.12);
-  border-radius: 6px;
+  background: #0d1b2a;
+  border: 1px solid rgba(26,152,255,0.25);
+  border-radius: 8px;
   z-index: 1000;
   max-height: 260px;
   overflow-y: auto;
   box-shadow: 0 8px 32px rgba(0,0,0,0.7);
   scrollbar-width: thin;
-  scrollbar-color: #333 transparent;
+  scrollbar-color: #1a3a5c transparent;
 }
 
 .suggestion-item {
@@ -83,13 +73,13 @@
   font-size: 0.88rem;
   font-weight: 500;
   transition: background 0.15s, color 0.15s;
-  border-bottom: 1px solid rgba(255,255,255,0.04);
+  border-bottom: 1px solid rgba(26,152,255,0.06);
 }
 
 .suggestion-item:last-child { border-bottom: none; }
 
 .suggestion-item:hover {
-  background: #e50914;
+  background: rgba(26,152,255,0.15);
   color: #fff;
 }
 
@@ -109,8 +99,6 @@
   margin-bottom: 20px;
 }
 
-/* ─── 5-column CSS Grid ─── */
-
 .movies-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -121,16 +109,12 @@
 @media (min-width: 576px) {
   .movies-grid { grid-template-columns: repeat(3, 1fr); }
 }
-
 @media (min-width: 768px) {
   .movies-grid { grid-template-columns: repeat(4, 1fr); }
 }
-
 @media (min-width: 1100px) {
   .movies-grid { grid-template-columns: repeat(5, 1fr); }
 }
-
-/* ─── Watchlist button on cards ─── */
 
 .watchlist-btn {
   position: absolute;
@@ -149,14 +133,12 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  transition: background 0.15s, color 0.15s, border-color 0.15s;
+  transition: all 0.3s ease;
   padding: 0;
 }
 
-.watchlist-btn:hover { background: rgba(229,9,20,0.25); border-color: #e50914; color: #e50914; }
-.watchlist-btn-active { color: #e50914 !important; border-color: #e50914 !important; }
-
-/* ─── Card poster fill ─── */
+.watchlist-btn:hover { background: rgba(26,152,255,0.25); border-color: #1a98ff; color: #1a98ff; }
+.watchlist-btn-active { color: #1a98ff !important; border-color: #1a98ff !important; }
 
 .card-poster {
   position: absolute;
@@ -164,4 +146,19 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+
+.card-rating-badge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background: rgba(13,27,42,0.85);
+  border: 1px solid rgba(245,197,24,0.3);
+  color: #f5c518;
+  border-radius: 6px;
+  padding: 2px 8px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  z-index: 10;
+  backdrop-filter: blur(4px);
 }

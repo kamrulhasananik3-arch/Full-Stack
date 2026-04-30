@@ -17,15 +17,15 @@
         </li>
       </ul>
       <ul class="navbar-nav align-items-center gap-3">
-        @if (!webService.isLoggedIn()) {
+        @if (!(auth.isAuthenticated$ | async)) {
           <li class="nav-item">
-            <a [routerLink]="['/login']" class="prime-nav-link">Sign In</a>
+            <button class="prime-nav-link btn-plain" (click)="login()">Sign In</button>
           </li>
           <li class="nav-item">
-            <a [routerLink]="['/register']" class="btn-prime-nav">Get Started</a>
+            <button class="btn-prime-nav" (click)="login()">Get Started</button>
           </li>
         }
-        @if (webService.isLoggedIn()) {
+        @if (auth.isAuthenticated$ | async) {
           <li class="nav-item">
             <a [routerLink]="['/watchlist']" routerLinkActive="nav-active" class="prime-nav-link watchlist-link">
               ❤️ Watchlist
@@ -34,10 +34,12 @@
               }
             </a>
           </li>
-          <li class="nav-item d-flex align-items-center gap-2" style="cursor:pointer" [routerLink]="['/profile']">
-            <div class="prime-avatar">{{ webService.getUsername()?.charAt(0)?.toUpperCase() }}</div>
-            <span class="prime-username">{{ webService.getUsername() }}</span>
-          </li>
+          @if (auth.user$ | async; as user) {
+            <li class="nav-item d-flex align-items-center gap-2" style="cursor:pointer" [routerLink]="['/profile']">
+              <div class="prime-avatar">{{ (user.nickname || user.name || user.email || 'U').charAt(0).toUpperCase() }}</div>
+              <span class="prime-username">{{ user.nickname || user.name || user.email }}</span>
+            </li>
+          }
           <li class="nav-item">
             <button class="prime-logout-btn" (click)="logout()">Sign Out</button>
           </li>

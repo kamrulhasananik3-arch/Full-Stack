@@ -1,11 +1,11 @@
 import { Component, ChangeDetectorRef, OnDestroy } from '@angular/core';
 import { RouterModule } from '@angular/router';
-import { DecimalPipe, UpperCasePipe } from '@angular/common';
+import { DecimalPipe } from '@angular/common';
 import { WebService } from '../service/web-service';
 
 @Component({
   selector: 'app-home',
-  imports: [RouterModule, DecimalPipe, UpperCasePipe],
+  imports: [RouterModule, DecimalPipe],
   templateUrl: './home.html',
   styleUrl: './home.css',
 })

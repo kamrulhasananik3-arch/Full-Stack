@@ -1,13 +1,15 @@
-import { Injectable } from "@angular/core";
-import { HttpClient, HttpHeaders } from "@angular/common/http";
+import { Injectable } from '@angular/core';
+import { HttpClient, HttpHeaders } from '@angular/common/http';
+import { AuthService } from '@auth0/auth0-angular';
+import { switchMap, take } from 'rxjs/operators';
 
 @Injectable({
-  providedIn: "root",
+  providedIn: 'root',
 })
 export class WebService {
   private API_URL = 'http://localhost:5003';
 
-  constructor(private http: HttpClient) { }
+  constructor(private http: HttpClient, private auth: AuthService) {}
 
   getMovies(page: number, genre = '', year = '', title = '', language = '') {
     let url = `${this.API_URL}/movies?page=${page}&per_page=20`;
@@ -30,6 +32,10 @@ export class WebService {
     return this.http.get<any>(`${this.API_URL}/movies/stats`);
   }
 
+  getMoviesByDecade() {
+    return this.http.get<any[]>(`${this.API_URL}/movies/by-decade`);
+  }
+
   getReviews(movieId: string) {
     return this.http.get<any>(`${this.API_URL}/api/movies/${movieId}/review`);
   }
@@ -43,23 +49,33 @@ export class WebService {
   }
 
   addRating(ratingData: any) {
-    const token = localStorage.getItem('access_token');
-    const headers = new HttpHeaders({ 'Authorization': `Bearer ${token}` });
-    return this.http.post<any>(`${this.API_URL}/ratings`, ratingData, { headers });
+    return this.auth.idTokenClaims$.pipe(
+      take(1),
+      switchMap(claims => {
+        const headers = new HttpHeaders({ Authorization: `Bearer ${claims!.__raw}` });
+        return this.http.post<any>(`${this.API_URL}/ratings`, ratingData, { headers });
+      })
+    );
   }
 
   deleteRating(ratingId: string) {
-    const token = localStorage.getItem('access_token');
-    const headers = new HttpHeaders({ 'Authorization': `Bearer ${token}` });
-    return this.http.delete<any>(`${this.API_URL}/ratings/${ratingId}`, { headers });
+    return this.auth.idTokenClaims$.pipe(
+      take(1),
+      switchMap(claims => {
+        const headers = new HttpHeaders({ Authorization: `Bearer ${claims!.__raw}` });
+        return this.http.delete<any>(`${this.API_URL}/ratings/${ratingId}`, { headers });
+      })
+    );
   }
 
-  register(userData: any) {
-    return this.http.post<any>(`${this.API_URL}/register`, userData);
-  }
-
-  login(credentials: any) {
-    return this.http.post<any>(`${this.API_URL}/login`, credentials);
+  deleteReview(movieId: string, reviewId: string) {
+    return this.auth.idTokenClaims$.pipe(
+      take(1),
+      switchMap(claims => {
+        const headers = new HttpHeaders({ Authorization: `Bearer ${claims!.__raw}` });
+        return this.http.delete<any>(`${this.API_URL}/api/movies/${movieId}/review/${reviewId}`, { headers });
+      })
+    );
   }
 
   getTMDBPoster(title: string) {
@@ -68,27 +84,8 @@ export class WebService {
     );
   }
 
-  isLoggedIn() {
-    return !!localStorage.getItem('access_token');
-  }
-
-  getUsername() {
-    return localStorage.getItem('username') || '';
-  }
-
-  logout() {
-    localStorage.removeItem('access_token');
-    localStorage.removeItem('username');
-  }
-
   getUserReviews(username: string) {
     return this.http.get<any[]>(`${this.API_URL}/api/reviews/user/${encodeURIComponent(username)}`);
-  }
-
-  deleteReview(movieId: string, reviewId: string) {
-    const token = localStorage.getItem('access_token');
-    const headers = new HttpHeaders({ 'Authorization': `Bearer ${token}` });
-    return this.http.delete<any>(`${this.API_URL}/api/movies/${movieId}/review/${reviewId}`, { headers });
   }
 
   addToWatchlist(movie: any) {

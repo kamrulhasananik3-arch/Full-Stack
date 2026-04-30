@@ -1,9 +1,9 @@
 from flask import Blueprint, jsonify, request, make_response
-from flask_jwt_extended import jwt_required, get_jwt_identity, verify_jwt_in_request
 from pymongo import MongoClient
 from bson import ObjectId
 from dotenv import load_dotenv
 import os
+import jwt
 from datetime import datetime
 
 load_dotenv()
@@ -18,8 +18,10 @@ else:
 
 client = MongoClient(os.getenv("MONGO_URI"), **mongo_kwargs)
 db = client["movie_api"]
+reviews_collection = db.reviews
 
 reviews_bp = Blueprint('reviews', __name__)
+
 
 def serialize(doc):
     if isinstance(doc, list):
@@ -28,18 +30,36 @@ def serialize(doc):
         return {k: str(v) if isinstance(v, ObjectId) else serialize(v) for k, v in doc.items()}
     return doc
 
+
+def get_auth0_identity():
+    """
+    Decode the Auth0 Bearer token from the Authorization header and return
+    the user's nickname (matching what is stored as review username).
+    Returns None if the token is missing or cannot be decoded.
+    """
+    auth_header = request.headers.get("Authorization", "")
+    if not auth_header.startswith("Bearer "):
+        return None
+    token = auth_header[7:]
+    try:
+        payload = jwt.decode(token, options={"verify_signature": False}, algorithms=["RS256"])
+        return payload.get("nickname") or payload.get("name") or payload.get("email") or payload.get("sub")
+    except Exception:
+        return None
+
+
 @reviews_bp.route('/api/movies/<string:movie_id>/review', methods=['GET'])
 def get_all_reviews(movie_id):
     try:
-        movie = db.movies.find_one({"_id": ObjectId(movie_id)}, {"reviews": 1, "_id": 0})
-
-        if not movie or "reviews" not in movie:
-            return make_response(jsonify({"error": "No reviews found"}), 404)
-
-        data_to_return = serialize(movie["reviews"])
-        return make_response(jsonify(data_to_return), 200)
+        movie_object_id = ObjectId(movie_id)
     except Exception:
         return make_response(jsonify({"error": "Invalid movie ID"}), 400)
+
+    reviews = list(
+        reviews_collection.find({"movie_id": movie_object_id}).sort("created_at", 1)
+    )
+    return make_response(jsonify(serialize(reviews)), 200)
+
 
 @reviews_bp.route('/api/movies/<string:movie_id>/review', methods=['POST'])
 def create_review(movie_id):
@@ -56,7 +76,8 @@ def create_review(movie_id):
         return make_response(jsonify({"error": "Star rating should be only numbers"}), 400)
 
     try:
-        movie = db.movies.find_one({"_id": ObjectId(movie_id)})
+        movie_object_id = ObjectId(movie_id)
+        movie = db.movies.find_one({"_id": movie_object_id})
         if not movie:
             return make_response(jsonify({"error": "No Movie ID found"}), 404)
     except Exception:
@@ -64,17 +85,18 @@ def create_review(movie_id):
 
     new_review = {
         "_id": ObjectId(),
+        "movie_id": movie_object_id,
         "username": data["username"],
         "review": data["review"],
-        "star": star_rating
+        "star": star_rating,
+        "created_at": datetime.utcnow(),
+        "updated_at": datetime.utcnow()
     }
 
-    db.movies.update_one(
-        {"_id": ObjectId(movie_id)},
-        {"$push": {"reviews": new_review}}
-    )
+    reviews_collection.insert_one(new_review)
 
     return make_response(jsonify({"message": "Review created successfully", "review_id": str(new_review["_id"])}), 201)
+
 
 @reviews_bp.route('/api/movies/<string:movie_id>/review/<string:review_id>', methods=['PUT'])
 def edit_review(movie_id, review_id):
@@ -91,50 +113,49 @@ def edit_review(movie_id, review_id):
         return make_response(jsonify({"error": "Star rating must be a number"}), 400)
 
     try:
-        result = db.movies.update_one(
-            {"_id": ObjectId(movie_id)},
+        movie_object_id = ObjectId(movie_id)
+        review_object_id = ObjectId(review_id)
+        result = reviews_collection.update_one(
+            {"_id": review_object_id, "movie_id": movie_object_id},
             {"$set": {
-                "reviews.$[r].review": data["review"],
-                "reviews.$[r].star": star_rating
-            }},
-            array_filters=[{"r._id": ObjectId(review_id)}]
+                "review": data["review"],
+                "star": star_rating,
+                "updated_at": datetime.utcnow()
+            }}
         )
-        if result.modified_count == 0:
+        if result.matched_count == 0:
             return make_response(jsonify({"error": "Review not found"}), 404)
         return make_response(jsonify({"message": "Review updated successfully"}), 200)
     except Exception as e:
         return make_response(jsonify({"error": str(e)}), 400)
 
+
 @reviews_bp.route('/api/movies/<string:movie_id>/review/<string:review_id>', methods=['DELETE'])
-@jwt_required()
 def delete_review(movie_id, review_id):
-    current_user = get_jwt_identity()
+    current_user = get_auth0_identity()
+    if not current_user:
+        return make_response(jsonify({"error": "Unauthorised"}), 401)
     try:
-        movie = db.movies.find_one({"_id": ObjectId(movie_id)})
-        if not movie:
-            return make_response(jsonify({"error": "Movie not found"}), 404)
-        review = next(
-            (r for r in movie.get("reviews", []) if str(r.get("_id")) == review_id),
-            None
-        )
+        movie_object_id = ObjectId(movie_id)
+        review_object_id = ObjectId(review_id)
+        review = reviews_collection.find_one({"_id": review_object_id, "movie_id": movie_object_id})
         if not review:
             return make_response(jsonify({"error": "Review not found"}), 404)
         if review.get("username") != current_user:
             return make_response(jsonify({"error": "Unauthorised"}), 403)
-        db.movies.update_one(
-            {"_id": ObjectId(movie_id)},
-            {"$pull": {"reviews": {"_id": ObjectId(review_id)}}}
-        )
+        reviews_collection.delete_one({"_id": review_object_id})
         return make_response(jsonify({"message": "Review deleted"}), 200)
     except Exception as e:
         return make_response(jsonify({"error": str(e)}), 400)
 
-@reviews_bp.route('/ratings', methods=['POST'])
-@jwt_required()
-def add_rating():
-    current_user = get_jwt_identity()
-    data = request.get_json()
 
+@reviews_bp.route('/ratings', methods=['POST'])
+def add_rating():
+    current_user = get_auth0_identity()
+    if not current_user:
+        return jsonify({"error": "Unauthorised — sign in to rate"}), 401
+
+    data = request.get_json()
     movie_id = data.get('movie_id')
     rating = data.get('rating')
     review_text = data.get('review_text', '')
@@ -156,10 +177,12 @@ def add_rating():
     db.ratings.insert_one(rating_doc)
     return jsonify({"message": "Rating added"}), 201
 
+
 @reviews_bp.route('/ratings/<string:rating_id>', methods=['DELETE'])
-@jwt_required()
 def delete_rating(rating_id):
-    current_user = get_jwt_identity()
+    current_user = get_auth0_identity()
+    if not current_user:
+        return jsonify({"error": "Unauthorised"}), 401
 
     try:
         rating_obj_id = ObjectId(rating_id)
@@ -177,23 +200,35 @@ def delete_rating(rating_id):
     db.ratings.delete_one({"_id": rating_obj_id})
     return jsonify({"message": "Rating deleted successfully"}), 200
 
+
 @reviews_bp.route('/api/reviews/user/<string:username>', methods=['GET'])
 def get_reviews_by_user(username):
-    movies = list(db.movies.find(
-        {"reviews.username": username},
-        {"title": 1, "reviews": 1, "_id": 1}
-    ))
+    reviews = list(reviews_collection.find({"username": username}).sort("created_at", 1))
+
+    if not reviews:
+        return jsonify([]), 200
+
+    movie_ids = {review.get("movie_id") for review in reviews if review.get("movie_id")}
+    movies = {
+        movie["_id"]: movie["title"]
+        for movie in db.movies.find({"_id": {"$in": list(movie_ids)}}, {"title": 1})
+    }
+
+    grouped_reviews = {}
+    for review in reviews:
+        movie_id = review.get("movie_id")
+        grouped_reviews.setdefault(movie_id, []).append(review)
 
     result = []
-    for movie in movies:
-        user_reviews = [r for r in movie.get("reviews", []) if r.get("username") == username]
+    for movie_id, user_reviews in grouped_reviews.items():
         result.append({
-            "movie_id": str(movie["_id"]),
-            "title": movie["title"],
+            "movie_id": str(movie_id),
+            "title": movies.get(movie_id, "Unknown title"),
             "reviews": serialize(user_reviews)
         })
 
     return jsonify(result), 200
+
 
 if __name__ == "__main__":
     print("reviews blueprint loaded. import it into a Flask app or run \"python -m blueprint.reviews.reviews\".")

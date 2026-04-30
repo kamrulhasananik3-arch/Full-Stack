@@ -3,6 +3,14 @@ import { provideHttpClient } from '@angular/common/http';
 import { provideHttpClientTesting } from '@angular/common/http/testing';
 import { HttpTestingController } from '@angular/common/http/testing';
 import { WebService } from './web-service';
+import { AuthService } from '@auth0/auth0-angular';
+import { of } from 'rxjs';
+
+const authServiceMock = {
+  getAccessTokenSilently: () => of('fake-token'),
+  isAuthenticated$: of(false),
+  user$: of(null),
+};
 
 describe('WebService', () => {
   let service: WebService;
@@ -14,6 +22,7 @@ describe('WebService', () => {
         WebService,
         provideHttpClient(),
         provideHttpClientTesting(),
+        { provide: AuthService, useValue: authServiceMock },
       ],
     });
     service = TestBed.inject(WebService);
@@ -52,25 +61,6 @@ describe('WebService', () => {
     req.flush({ title: 'The Dark Knight' });
   });
 
-  it('login() should make POST request with credentials', () => {
-    const creds = { username: 'testuser', password: 'pass123' };
-    service.login(creds).subscribe();
-    const req = httpMock.expectOne(r => r.url.includes('/login'));
-    expect(req.request.method).toBe('POST');
-    expect(req.request.body).toEqual(creds);
-    req.flush({ access_token: 'fake-token' });
-  });
-
-  it('isLoggedIn() should return false when no token in localStorage', () => {
-    localStorage.removeItem('access_token');
-    expect(service.isLoggedIn()).toBe(false);
-  });
-
-  it('isLoggedIn() should return true when token exists in localStorage', () => {
-    localStorage.setItem('access_token', 'fake-token');
-    expect(service.isLoggedIn()).toBe(true);
-  });
-
   it('getStats() should make GET request to /movies/stats', () => {
     service.getStats().subscribe();
     const req = httpMock.expectOne(r => r.url.includes('/movies/stats'));
@@ -78,12 +68,36 @@ describe('WebService', () => {
     req.flush({ total_movies: 9999 });
   });
 
-  it('register() should make POST request with user data', () => {
-    const userData = { username: 'newuser', password: 'pass123' };
-    service.register(userData).subscribe();
-    const req = httpMock.expectOne(r => r.url.includes('/register'));
-    expect(req.request.method).toBe('POST');
-    expect(req.request.body).toEqual(userData);
-    req.flush({ message: 'User created' });
+  it('addReview() should make POST request with review data', () => {
+    const data = { username: 'alice', review: 'Great film!', star: 5 };
+    service.addReview('abc123', data).subscribe();
+    const req = httpMock.expectOne(r => r.url.includes('/review') && r.method === 'POST');
+    expect(req.request.body).toEqual(data);
+    req.flush({ message: 'Review added' });
+  });
+
+  it('editReview() should make PUT request with updated data', () => {
+    const data = { review: 'Updated review', star: 4 };
+    service.editReview('movieId', 'reviewId', data).subscribe();
+    const req = httpMock.expectOne(r => r.method === 'PUT');
+    expect(req.request.body).toEqual(data);
+    req.flush({ message: 'Updated' });
+  });
+
+  it('addToWatchlist() and getWatchlist() should persist to localStorage', () => {
+    const movie = { title: 'Inception', poster: '', vote_average: 8.8 };
+    service.addToWatchlist(movie);
+    const list = service.getWatchlist();
+    expect(list.length).toBe(1);
+    expect(list[0].title).toBe('Inception');
+  });
+
+  it('removeFromWatchlist() should remove the correct movie', () => {
+    service.addToWatchlist({ title: 'Inception', poster: '', vote_average: 8.8 });
+    service.addToWatchlist({ title: 'Dune', poster: '', vote_average: 8.0 });
+    service.removeFromWatchlist('Inception');
+    const list = service.getWatchlist();
+    expect(list.length).toBe(1);
+    expect(list[0].title).toBe('Dune');
   });
 });

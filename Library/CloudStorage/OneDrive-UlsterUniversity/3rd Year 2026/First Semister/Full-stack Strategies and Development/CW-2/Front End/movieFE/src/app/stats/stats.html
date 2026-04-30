@@ -1,93 +1,138 @@
-<div class="container">
-  <div class="stats-header">
-    <h1 class="stats-title">Database <span>Statistics</span></h1>
+<div class="stats-page page-fade">
+
+  <div class="stats-hero">
+    <div class="container">
+      <h1 class="stats-hero-title">Database <span>Analytics</span></h1>
+      <p class="stats-hero-sub">Insights across the entire movie collection</p>
+    </div>
   </div>
 
   @if (loading) {
-    <div class="text-center py-5">
+    <div class="container text-center py-5">
       <div class="nf-spinner mx-auto"></div>
-      <p class="mt-4" style="color:rgba(255,255,255,0.3);font-size:0.88rem">Loading stats...</p>
+      <p class="mt-4" style="color:rgba(255,255,255,0.3);font-size:0.88rem">Loading analytics…</p>
     </div>
   }
 
   @if (stats && !loading) {
-    <div class="row g-4 mb-5">
-      <div class="col-sm-4">
-        <div class="nf-stat">
-          <div class="nf-stat-number">{{ stats.total_movies | number }}</div>
-          <div class="nf-stat-label">Total Movies</div>
+
+    <div class="container">
+      <div class="kpi-grid fade-up">
+
+        <div class="kpi-card kpi-blue">
+          <div class="kpi-icon">🎬</div>
+          <div class="kpi-number">{{ displayTotal | number }}</div>
+          <div class="kpi-label">Total Movies</div>
+          <div class="kpi-glow kpi-glow-blue"></div>
         </div>
-      </div>
-      <div class="col-sm-4">
-        <div class="nf-stat">
-          <div class="nf-stat-number">{{ stats.movies_by_genre?.length }}</div>
-          <div class="nf-stat-label">Unique Genres</div>
+
+        <div class="kpi-card kpi-teal">
+          <div class="kpi-icon">🎭</div>
+          <div class="kpi-number">{{ displayGenres }}</div>
+          <div class="kpi-label">Unique Genres</div>
+          <div class="kpi-glow kpi-glow-teal"></div>
         </div>
-      </div>
-      <div class="col-sm-4">
-        <div class="nf-stat">
-          <div class="nf-stat-number">{{ stats.movies_by_language?.length }}</div>
-          <div class="nf-stat-label">Languages</div>
+
+        <div class="kpi-card kpi-purple">
+          <div class="kpi-icon">🌍</div>
+          <div class="kpi-number">{{ displayLanguages }}</div>
+          <div class="kpi-label">Languages</div>
+          <div class="kpi-glow kpi-glow-purple"></div>
         </div>
+
+        <div class="kpi-card kpi-gold">
+          <div class="kpi-icon">⭐</div>
+          <div class="kpi-number">{{ avgRatingDisplay }}</div>
+          <div class="kpi-label">Average Rating</div>
+          <div class="kpi-glow kpi-glow-gold"></div>
+        </div>
+
       </div>
     </div>
 
-    <div class="row g-4 mb-4">
-      <div class="col-sm-6">
-        <div class="nf-data-card">
-          <div class="nf-data-card-header">🔥 Top 5 by Popularity</div>
-          <div class="nf-data-card-body" style="max-height:unset;overflow:visible">
-            @for (movie of stats.top_5_by_popularity; track movie.title; let i = $index) {
-              <div class="rank-row">
-                <div class="rank-num" [class.gold]="i===0" [class.silver]="i===1" [class.bronze]="i===2" [class.default]="i>2">
-                  {{ i + 1 }}
-                </div>
-                <a [routerLink]="['/movies', movie.title]"
-                  style="color:#fff;text-decoration:none;font-weight:600;font-size:0.88rem;flex:1;min-width:0"
-                  class="text-truncate">{{ movie.title }}</a>
-                <span style="background:rgba(245,197,24,0.1);color:#f5c518;border:1px solid rgba(245,197,24,0.2);border-radius:12px;padding:3px 10px;font-size:0.75rem;font-weight:700;flex-shrink:0">
-                  ⭐ {{ movie.vote_average }}
-                </span>
-              </div>
-            }
+    <div class="container mt-5">
+      <div class="row g-4 fade-up">
+        <div class="col-md-6">
+          <div class="chart-card">
+            <div class="chart-card-header">Genre Distribution</div>
+            <div class="chart-body">
+              <canvas #genreChartCanvas></canvas>
+            </div>
           </div>
         </div>
-      </div>
-
-      <div class="col-sm-6">
-        <div class="nf-data-card">
-          <div class="nf-data-card-header">🎭 Genres Breakdown</div>
-          <div class="nf-data-card-body">
-            @for (genre of stats.movies_by_genre; track genre._id) {
-              <div class="genre-row">
-                <div class="genre-row-name">
-                  <span>{{ genre._id }}</span>
-                  <span class="genre-row-count">{{ genre.movie_count }}</span>
-                </div>
-                <div class="nf-progress">
-                  <div class="nf-progress-bar"
-                    [style.width.%]="(genre.movie_count / stats.movies_by_genre[0]?.movie_count) * 100">
-                  </div>
-                </div>
-              </div>
-            }
+        <div class="col-md-6">
+          <div class="chart-card">
+            <div class="chart-card-header">Top Languages</div>
+            <div class="chart-body chart-body-bar">
+              <canvas #langChartCanvas></canvas>
+            </div>
           </div>
         </div>
       </div>
     </div>
 
-    <div class="nf-data-card p-4">
-      <div style="font-weight:700;font-size:0.88rem;color:rgba(255,255,255,0.7);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:16px">
-        🌍 Languages
-      </div>
-      <div class="d-flex flex-wrap gap-2">
-        @for (lang of stats.movies_by_language; track lang._id) {
-          <span style="background:rgba(255,255,255,0.05);color:rgba(255,255,255,0.6);border:1px solid rgba(255,255,255,0.08);border-radius:20px;padding:5px 14px;font-size:0.78rem;font-weight:500">
-            {{ lang._id }}
-            <span style="color:rgba(255,255,255,0.3);margin-left:4px">{{ lang.count }}</span>
-          </span>
+    <div class="container mt-5">
+      <h2 class="section-heading fade-up">🔥 Top 5 by Popularity</h2>
+      <div class="top5-scroll fade-up">
+        @for (movie of stats.top_5_by_popularity; track movie.title; let i = $index) {
+          <a [routerLink]="['/movies', movie.title]" class="top5-card">
+            <div class="top5-filmstrip-top"></div>
+            <div class="top5-bg"
+                 [style.backgroundImage]="topMoviePosters[movie.title] ? 'url(' + topMoviePosters[movie.title] + ')' : 'none'">
+            </div>
+            <div class="top5-overlay"></div>
+            <div class="top5-rank" [class]="getRankClass(i)">#{{ i + 1 }}</div>
+            <div class="top5-info">
+              <div class="top5-title">{{ movie.title }}</div>
+              <div class="top5-rating">⭐ {{ movie.vote_average }}</div>
+            </div>
+            <div class="top5-filmstrip-bottom"></div>
+          </a>
         }
       </div>
     </div>
+
+    @if (decadeData.length > 0) {
+      <div class="container mt-5">
+        <h2 class="section-heading fade-up">📅 Movies by Decade</h2>
+        <div class="decade-timeline fade-up">
+          @for (d of decadeData; track d.decade) {
+            <div class="decade-col">
+              <div class="decade-count">{{ d.count }}</div>
+              <div class="decade-bar-wrap">
+                <div class="decade-bar"
+                     [style.height.%]="(d.count / getMaxDecadeCount()) * 100">
+                </div>
+              </div>
+              <div class="decade-label">{{ d.decade }}</div>
+            </div>
+          }
+        </div>
+      </div>
+    }
+
+    <div class="container mt-5 mb-5">
+      <h2 class="section-heading fade-up">🎭 Genre Breakdown</h2>
+      <div class="genre-progress-list fade-up">
+        @for (genre of stats.movies_by_genre; track genre._id) {
+          <div class="genre-progress-row">
+            <div class="genre-progress-label">
+              <span class="genre-dot"></span>
+              <span class="genre-name">{{ genre._id }}</span>
+            </div>
+            <div class="genre-progress-bar-wrap">
+              <div class="genre-progress-bar-fill"
+                   [style.width.%]="(genre.movie_count / getMaxGenreCount()) * 100">
+              </div>
+            </div>
+            <span class="genre-progress-pct">
+              {{ ((genre.movie_count / getMaxGenreCount()) * 100).toFixed(0) }}%
+            </span>
+            <span class="genre-progress-count">{{ genre.movie_count }}</span>
+          </div>
+        }
+      </div>
+    </div>
+
   }
 </div>

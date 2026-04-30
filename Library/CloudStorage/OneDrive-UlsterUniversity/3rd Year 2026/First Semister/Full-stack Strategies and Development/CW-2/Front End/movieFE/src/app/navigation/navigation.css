@@ -6,18 +6,20 @@
 }
 
 .prime-nav.scrolled {
-  background: rgba(10,10,18,0.97) !important;
+  background: rgba(10,12,18,0.97) !important;
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
-  border-bottom: 1px solid rgba(255,255,255,0.04) !important;
+  border-bottom: 1px solid rgba(26,152,255,0.08) !important;
+  box-shadow: 0 1px 30px rgba(0,0,0,0.5);
 }
 
 .prime-brand {
+  font-family: 'Bebas Neue', 'Inter', sans-serif;
   font-size: 2rem;
   font-weight: 900;
-  color: #e50914 !important;
+  color: #1a98ff !important;
   text-decoration: none !important;
-  letter-spacing: -0.04em;
+  letter-spacing: 0.05em;
   line-height: 1;
   transition: opacity 0.2s;
 }
@@ -42,7 +44,7 @@
   left: 12px;
   right: 12px;
   height: 2px;
-  background: var(--prime-blue);
+  background: #1a98ff;
   border-radius: 1px;
   transform: scaleX(0);
   transition: transform 0.2s ease;
@@ -51,35 +53,41 @@
 .prime-nav-link:hover { color: #fff !important; }
 .prime-nav-link:hover::after { transform: scaleX(1); }
 
-.prime-nav-link.nav-active {
-  color: #fff !important;
-}
+.prime-nav-link.nav-active { color: #fff !important; }
+.prime-nav-link.nav-active::after { transform: scaleX(1); }
 
-.prime-nav-link.nav-active::after {
-  transform: scaleX(1);
+.btn-plain {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
 }
 
 .btn-prime-nav {
-  background: var(--prime-blue);
+  background: #1a98ff;
   color: #fff !important;
   font-weight: 700;
   font-size: 0.83rem;
   padding: 7px 18px;
   border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
   text-decoration: none !important;
-  transition: background 0.2s, transform 0.15s;
+  transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
   display: inline-block;
 }
 
 .btn-prime-nav:hover {
-  background: var(--prime-blue-hover);
+  background: #0d84e8;
   transform: scale(1.03);
+  box-shadow: 0 4px 16px rgba(26,152,255,0.4);
 }
 
 .prime-avatar {
   width: 32px;
   height: 32px;
-  background: var(--prime-blue);
+  background: #1a98ff;
   border-radius: 6px;
   color: #fff;
   font-weight: 800;
@@ -88,6 +96,11 @@
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
+  transition: box-shadow 0.2s;
+}
+
+.prime-avatar:hover {
+  box-shadow: 0 0 0 2px rgba(26,152,255,0.5);
 }
 
 .prime-username {
@@ -98,8 +111,8 @@
 
 .prime-logout-btn {
   background: none;
-  border: 1px solid rgba(255,255,255,0.3);
-  color: rgba(255,255,255,0.7);
+  border: 1px solid rgba(255,255,255,0.2);
+  color: rgba(255,255,255,0.65);
   border-radius: 5px;
   padding: 7px 18px;
   font-size: 0.88rem;
@@ -111,9 +124,9 @@
 }
 
 .prime-logout-btn:hover {
-  border-color: rgba(255,255,255,0.7);
+  border-color: rgba(255,255,255,0.6);
   color: #fff;
-  background: rgba(255,255,255,0.06);
+  background: rgba(255,255,255,0.05);
 }
 
 .navbar-toggler {
@@ -126,7 +139,7 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: #e50914;
+  background: #1a98ff;
   color: #fff;
   font-size: 0.65rem;
   font-weight: 800;

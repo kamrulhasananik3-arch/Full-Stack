@@ -1,57 +1,115 @@
-<div class="container page-fade profile-page">
+<div class="profile-page page-fade">
+
   @if (loading) {
-    <div class="text-center py-5">
+    <div class="text-center py-5" style="padding-top:120px!important">
       <div class="nf-spinner mx-auto"></div>
     </div>
   }
 
   @if (!loading) {
+
     <div class="profile-hero">
-      <div class="profile-avatar-big">{{ username?.charAt(0)?.toUpperCase() }}</div>
-      <div class="profile-info">
-        <h1 class="profile-name">{{ username }}</h1>
-        <div class="profile-stats">
-          <div class="profile-stat">
-            <span class="stat-value">{{ totalReviews }}</span>
-            <span class="stat-label">Reviews</span>
+      <div class="profile-hero-bg"></div>
+      <div class="container">
+        <div class="profile-hero-inner">
+          <div class="profile-avatar-ring">
+            <div class="profile-avatar-circle">{{ avatarInitial }}</div>
           </div>
-          <div class="profile-stat">
-            <span class="stat-value">{{ averageStar }}</span>
-            <span class="stat-label">Avg Stars</span>
-          </div>
-          <div class="profile-stat">
-            <span class="stat-value">{{ userReviews.length }}</span>
-            <span class="stat-label">Movies Reviewed</span>
+          <div class="profile-hero-info">
+            <h1 class="profile-username">{{ username }}</h1>
+            <div class="profile-badges">
+              <span class="profile-badge">{{ totalReviews }} Reviews</span>
+              <span class="profile-badge">{{ moviesReviewed }} Movies</span>
+              <span class="profile-badge">⭐ {{ averageStarDisplay }} Avg</span>
+            </div>
           </div>
         </div>
       </div>
     </div>
 
-    <h2 class="nf-section-title mt-4 mb-3">Your Reviews</h2>
+    <div class="container">
+      <div class="profile-kpi-row fade-up">
 
-    @if (userReviews.length === 0) {
-      <div class="text-center py-5">
-        <div style="font-size:3.5rem;opacity:0.12">✍️</div>
-        <p class="mt-3" style="color:rgba(255,255,255,0.3)">You haven't written any reviews yet.</p>
-        <a [routerLink]="['/movies']" class="btn-netflix mt-2" style="text-decoration:none;display:inline-block">Browse Movies</a>
-      </div>
-    }
+        <div class="profile-kpi-card kpi-blue">
+          <div class="pkpi-label">Total Reviews</div>
+          <div class="pkpi-number">{{ displayReviews }}</div>
+          <div class="pkpi-glow g-blue"></div>
+        </div>
 
-    @for (entry of userReviews; track entry.movie_id) {
-      <div class="profile-movie-group">
-        <a class="profile-movie-title" [routerLink]="['/movies', entry.title]">{{ entry.title }}</a>
-        @for (review of entry.reviews; track $index) {
-          <div class="profile-review-card">
-            <div class="d-flex justify-content-between align-items-start mb-2">
-              <div class="star-display">
-                @for (s of getStars(review.star); track $index) { ⭐ }
-              </div>
-              <button class="delete-btn" (click)="deleteReview(entry.movie_id, review._id?.$oid || review._id)">Delete</button>
-            </div>
-            <p class="profile-review-text">{{ review.review }}</p>
+        <div class="profile-kpi-card kpi-ring-card">
+          <div class="pkpi-label">Avg Star Rating</div>
+          <div class="pkpi-ring-wrap">
+            <svg class="pkpi-ring" viewBox="0 0 80 80">
+              <circle cx="40" cy="40" r="30" fill="none" stroke="rgba(26,152,255,0.1)" stroke-width="6"/>
+              <circle cx="40" cy="40" r="30" fill="none"
+                      stroke="#1a98ff" stroke-width="6"
+                      stroke-linecap="round"
+                      [attr.stroke-dasharray]="ringCircumference"
+                      [attr.stroke-dashoffset]="ringDashOffset"
+                      transform="rotate(-90 40 40)"
+                      style="transition: stroke-dashoffset 1.4s ease"/>
+            </svg>
+            <div class="pkpi-ring-label">{{ displayAvgStarFormatted }}</div>
           </div>
-        }
+          <div class="pkpi-glow g-teal"></div>
+        </div>
+
+        <div class="profile-kpi-card kpi-teal">
+          <div class="pkpi-label">Movies Reviewed</div>
+          <div class="pkpi-number">{{ displayMovies }}</div>
+          <div class="pkpi-glow g-teal"></div>
+        </div>
+
       </div>
-    }
+    </div>
+
+    <div class="container mt-4 mb-5">
+      <h2 class="section-heading fade-up">Your Reviews</h2>
+
+      @if (userReviews.length === 0) {
+        <div class="profile-empty fade-up">
+          <div class="empty-icon">🎬</div>
+          <h3 class="empty-title">No reviews yet</h3>
+          <p class="empty-sub">Start watching — start reviewing!</p>
+          <a [routerLink]="['/movies']" class="btn-prime">Browse Movies</a>
+        </div>
+      }
+
+      @for (entry of userReviews; track entry.movie_id) {
+        <div class="profile-movie-block fade-up">
+
+          <div class="pmovie-header">
+            @if (posterCache[entry.title]) {
+              <img class="pmovie-poster" [src]="posterCache[entry.title]" [alt]="entry.title">
+            }
+            <a class="pmovie-title" [routerLink]="['/movies', entry.title]">{{ entry.title }}</a>
+            <span class="pmovie-count">{{ entry.reviews?.length }} review{{ entry.reviews?.length !== 1 ? 's' : '' }}</span>
+          </div>
+
+          <div class="pmovie-reviews">
+            @for (review of entry.reviews; track $index) {
+              <div class="preview-card">
+                <div class="preview-top">
+                  <div class="preview-stars">
+                    @for (s of getStars(review.star); track $index) {
+                      <span class="star-filled">★</span>
+                    }
+                    @for (s of getStars(5 - review.star); track $index) {
+                      <span class="star-empty">★</span>
+                    }
+                  </div>
+                  <button class="preview-delete" (click)="deleteReview(entry.movie_id, review._id?.$oid || review._id)" title="Delete review">
+                    🗑
+                  </button>
+                </div>
+                <p class="preview-text">{{ review.review }}</p>
+              </div>
+            }
+          </div>
+
+        </div>
+      }
+    </div>
+
   }
 </div>
