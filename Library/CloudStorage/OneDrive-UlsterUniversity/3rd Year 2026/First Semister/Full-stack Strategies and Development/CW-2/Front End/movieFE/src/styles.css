@@ -17,11 +17,24 @@
   --border-faint: rgba(255,255,255,0.06);
 }
 
+html.light {
+  --bg:           #f0f4f8;
+  --bg-deep:      #e4eaf2;
+  --card-dark:    #ffffff;
+  --card-darker:  #f5f7fa;
+  --text:         #0d1b2a;
+  --text-muted:   #5a6a7a;
+  --text-dim:     rgba(0,0,0,0.25);
+  --border:       rgba(26,152,255,0.2);
+  --border-faint: rgba(0,0,0,0.07);
+}
+
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 
 body {
   padding-top: 68px;
+  padding-bottom: 110px;
   background: var(--bg);
   color: var(--text);
   font-family: 'Inter', system-ui, -apple-system, sans-serif;
@@ -33,6 +46,10 @@ body {
 ::-webkit-scrollbar-track { background: var(--bg-deep); }
 ::-webkit-scrollbar-thumb { background: #1a3a5c; border-radius: 3px; }
 ::-webkit-scrollbar-thumb:hover { background: var(--prime-blue); }
+
+html.light ::-webkit-scrollbar-track { background: #e4eaf2; }
+html.light ::-webkit-scrollbar-thumb { background: rgba(26,152,255,0.4); border-radius: 3px; }
+html.light ::-webkit-scrollbar-thumb:hover { background: var(--prime-blue); }
 
 .prime-card {
   background: var(--card-dark);
@@ -444,3 +461,188 @@ body {
   to   { opacity: 1; transform: translateY(0); }
 }
 .page-fade { animation: pageFadeIn 0.35s ease both; }
+
+/* ═══════════════════════════════════════════════════════════════════
+   Light mode — comprehensive overrides with !important to beat
+   Angular's view-encapsulation scoped component styles
+   ═══════════════════════════════════════════════════════════════════ */
+
+html.light body { background: var(--bg) !important; color: var(--text) !important; }
+
+/* Scrollbar */
+html.light ::-webkit-scrollbar-track { background: #e4eaf2 !important; }
+html.light ::-webkit-scrollbar-thumb { background: #b0c0d4 !important; }
+html.light ::-webkit-scrollbar-thumb:hover { background: #1a98ff !important; }
+
+/* ── Global inputs ── */
+html.light .nf-input {
+  background: rgba(0,0,0,0.05) !important;
+  border-color: rgba(26,152,255,0.22) !important;
+  color: #0d1b2a !important;
+}
+html.light .nf-input::placeholder { color: #8b9ab0 !important; }
+html.light .nf-input:focus { background: rgba(26,152,255,0.07) !important; }
+
+/* ── Profile page ── */
+html.light .profile-hero-bg {
+  background: linear-gradient(135deg, #dde8f4 0%, #c8d8ed 60%, #e4eaf2 100%) !important;
+}
+html.light .profile-avatar-circle { background: #e0eaf5 !important; }
+html.light .profile-username { color: #0d1b2a !important; }
+html.light .profile-email   { color: #5a6a7a !important; }
+html.light .profile-badge   { background: rgba(26,152,255,0.09) !important; color: rgba(13,27,42,0.7) !important; }
+html.light .profile-kpi-card   { background: #fff !important; }
+html.light .profile-movie-block { background: #fff !important; }
+html.light .preview-card    { background: rgba(240,244,248,0.8) !important; border-color: rgba(0,0,0,0.07) !important; }
+html.light .preview-text    { color: rgba(13,27,42,0.65) !important; }
+html.light .pmovie-count    { color: #5a6a7a !important; }
+html.light .pkpi-label      { color: #5a6a7a !important; }
+html.light .profile-empty   { background: #fff !important; }
+html.light .empty-title     { color: #0d1b2a !important; }
+html.light .empty-sub       { color: #5a6a7a !important; }
+html.light .section-heading { color: #0d1b2a !important; }
+html.light .edit-profile-card  { background: #fff !important; }
+html.light .edit-profile-title { color: #0d1b2a !important; }
+html.light .edit-label      { color: #5a6a7a !important; }
+html.light .edit-input {
+  background: rgba(0,0,0,0.05) !important;
+  border-color: rgba(26,152,255,0.2) !important;
+  color: #0d1b2a !important;
+}
+html.light .edit-input::placeholder { color: #8b9ab0 !important; }
+html.light .btn-cancel {
+  border-color: rgba(0,0,0,0.15) !important;
+  color: rgba(13,27,42,0.55) !important;
+}
+html.light .btn-cancel:hover { border-color: rgba(0,0,0,0.35) !important; color: #0d1b2a !important; }
+
+/* ── Stats page ── */
+html.light .stats-hero {
+  background: linear-gradient(135deg, #d8e8f5 0%, #c5d8ef 50%, #e4eaf2 100%) !important;
+  border-color: rgba(26,152,255,0.12) !important;
+}
+html.light .stats-hero-title { color: #0d1b2a !important; }
+html.light .stats-hero-sub   { color: #5a6a7a !important; }
+html.light .kpi-card     { background: #fff !important; }
+html.light .kpi-label    { color: #5a6a7a !important; }
+html.light .chart-card   { background: #fff !important; }
+html.light .chart-card-header { color: rgba(13,27,42,0.6) !important; border-color: rgba(0,0,0,0.07) !important; }
+html.light .decade-timeline   { background: #fff !important; border-color: rgba(26,152,255,0.14) !important; }
+html.light .decade-label      { color: #5a6a7a !important; }
+html.light .genre-progress-list { background: #fff !important; border-color: rgba(26,152,255,0.14) !important; }
+html.light .genre-name        { color: rgba(13,27,42,0.8) !important; }
+html.light .genre-progress-row { border-color: rgba(0,0,0,0.06) !important; }
+html.light .top5-scroll::-webkit-scrollbar-thumb { background: #b0c0d4 !important; }
+
+/* ── Movies page ── */
+html.light .movies-title { color: #0d1b2a !important; }
+html.light .search-bar   { background: #fff !important; border-color: rgba(26,152,255,0.14) !important; }
+html.light .search-label { color: rgba(13,27,42,0.4) !important; }
+html.light .results-count { color: rgba(13,27,42,0.4) !important; }
+html.light .suggestions-dropdown {
+  background: #fff !important;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.12) !important;
+  border-color: rgba(26,152,255,0.2) !important;
+}
+html.light .suggestion-item { color: rgba(13,27,42,0.85) !important; border-color: rgba(0,0,0,0.05) !important; }
+html.light .suggestion-item:hover { background: rgba(26,152,255,0.08) !important; color: #0d1b2a !important; }
+html.light .movie-grid-card { background: #fff !important; }
+html.light .movie-grid-card .card-bg {
+  background: linear-gradient(160deg, #dde8f4, #c8d8ed, #b8cfe8) !important;
+}
+html.light .card-title { color: #0d1b2a !important; }
+
+/* ── Home page ── */
+html.light .shelf-section  { background: var(--bg) !important; }
+html.light .shelf-heading  { color: #0d1b2a !important; }
+html.light .shelf-count    { color: rgba(13,27,42,0.35) !important; }
+html.light .shelf-name     { color: #0d1b2a !important; }
+html.light .shelf-poster   { background: #dde8f4 !important; }
+
+/* ── Login page ── */
+html.light .auth-bg {
+  background: radial-gradient(ellipse at 30% 50%, rgba(26,152,255,0.09) 0%, transparent 60%),
+              radial-gradient(ellipse at 80% 20%, rgba(0,212,232,0.05) 0%, transparent 50%),
+              #f0f4f8 !important;
+}
+html.light .auth-card {
+  background: rgba(255,255,255,0.92) !important;
+  border-color: rgba(26,152,255,0.18) !important;
+}
+html.light .auth-title    { color: #0d1b2a !important; }
+html.light .auth-sub      { color: #5a6a7a !important; }
+html.light .btn-auth-outline { color: #0d1b2a !important; }
+html.light .auth-divider { color: #8b9ab0 !important; }
+html.light .auth-divider::before,
+html.light .auth-divider::after { background: rgba(0,0,0,0.09) !important; }
+html.light .auth-note { color: rgba(13,27,42,0.3) !important; }
+
+/* ── Shared component classes ── */
+html.light .nf-stat   { background: #fff !important; }
+html.light .review-nf { background: #fff !important; }
+html.light .prime-card { background: #fff !important; }
+html.light .nf-data-card { background: #fff !important; }
+html.light .nf-data-card-header { color: rgba(13,27,42,0.6) !important; }
+html.light .rank-row  { color: #0d1b2a !important; }
+html.light .rank-row:hover { background: rgba(26,152,255,0.04) !important; }
+html.light .rank-num.default {
+  background: rgba(0,0,0,0.06) !important;
+  color: rgba(13,27,42,0.45) !important;
+  border-color: rgba(0,0,0,0.09) !important;
+}
+html.light .genre-row-name { color: rgba(13,27,42,0.75) !important; }
+html.light .nf-progress { background: rgba(26,152,255,0.10) !important; }
+html.light .nf-page-btn {
+  background: #fff !important;
+  border-color: rgba(26,152,255,0.18) !important;
+  color: #5a6a7a !important;
+}
+html.light .nf-section-title { color: #0d1b2a !important; }
+html.light .nf-section-title::after { background: rgba(26,152,255,0.15) !important; }
+
+/* ── Light mode buttons ── */
+html.light .btn-prime,
+html.light .btn-netflix {
+  background: #1a98ff;
+  color: #fff;
+}
+html.light .btn-prime:hover,
+html.light .btn-netflix:hover {
+  background: #0d84e8;
+  color: #fff;
+}
+
+html.light .btn-netflix-outline {
+  background: rgba(26,152,255,0.08);
+  color: #0d1b2a;
+  border: 1px solid rgba(26,152,255,0.3);
+}
+html.light .btn-netflix-outline:hover {
+  background: rgba(26,152,255,0.15);
+  color: #0d1b2a;
+  border-color: #1a98ff;
+}
+
+/* ── Light mode inputs ── */
+html.light .nf-input {
+  background: rgba(255, 255, 255, 0.8);
+  border-color: rgba(26, 152, 255, 0.2);
+  color: #0d1b2a;
+}
+html.light .nf-input::placeholder {
+  color: rgba(13, 27, 42, 0.4);
+}
+html.light .nf-input:focus {
+  background: #fff;
+  border-color: #1a98ff;
+}
+
+/* ── Light mode movie cards ── */
+html.light .movie-grid-card {
+  background: white;
+  border: 1px solid rgba(26, 152, 255, 0.12);
+}
+html.light .movie-grid-card:hover {
+  border-color: #1a98ff;
+  box-shadow: 0 16px 48px rgba(26, 152, 255, 0.15);
+}
